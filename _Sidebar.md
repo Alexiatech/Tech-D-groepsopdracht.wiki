@@ -23,11 +23,11 @@
 * [Application & Database structure's](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Application-&-Database-structure's)
 
 ## Client-side | 
-* [Progressive Enhancement]()
-* [API's research]()
-* [Client-side Component]()
+* [Progressive Enhancement](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Progressive-Enhancement)
+* [API's research](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/API's-research)
+* [Client-side Component](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Client-side-Component)
 
 ## Summary & Metadata | 
-* [Resources]()
-* [Teamwork]()
+* [Resources](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Resources)
+* [Teamwork](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Teamwork)
 
