@@ -13,8 +13,8 @@
 
 ## Feature's | 
 * [Liken - Thijmen](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Liken---Thijmen)
-* [Registreren - Alexia]()
-* [Profiel aanmaken - Lynn]()
+* [Registreren - Alexia](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Registreren---Alexia)
+* [Profiel aanmaken - Lynn]([Profiel aanmaken - Lynn](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Registreren---Alexia))
 * [Filteren - Lars]()
 * [Filteren - Youri]()
 
