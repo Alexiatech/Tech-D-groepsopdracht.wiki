@@ -1,1 +1,1 @@
-fqf
+[Trello link](https://trello.com/b/WXOMdFW2/tech-d-groepsopdracht)
