@@ -1,8 +1,5 @@
 ## Concept | 
 * [Idea & Concept]()
-* [Target Audience]()
-* [Job Stories]()
-* [Requirements]()
 * [Design & Styling]()
 * [Interface]()
 * [Feature Process Explained]()
@@ -12,8 +9,8 @@
 * [Local Dev Environment]()
 * [Planning tools]()
 * [Linters and Standards]()
-* [Deployment]()
-* [Dev Dependencies & Dependencies]()
+
+
 
 ## Feature's | 
 * [Liken - Thijmen]()
@@ -25,7 +22,6 @@
 ## Server-side | 
 * [Templating engine]()
 * [Application & Database structure's]()
-* [HTTP Status]()
 
 ## Client-side | 
 * [Progressive Enhancement]()
