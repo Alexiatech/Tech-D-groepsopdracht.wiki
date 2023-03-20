@@ -14,13 +14,13 @@
 ## Feature's | 
 * [Liken - Thijmen](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Liken---Thijmen)
 * [Registreren - Alexia](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Registreren---Alexia)
-* [Profiel aanmaken - Lynn]([Profiel aanmaken - Lynn](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Registreren---Alexia))
-* [Filteren - Lars]()
-* [Filteren - Youri]()
+* [Profiel aanmaken - Lynn](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Registreren---Alexia))
+* [Filteren - Lars](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Filteren---Lars)
+* [Filteren - Youri](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Filteren-Youri)
 
 ## Server-side | 
-* [Templating engine]()
-* [Application & Database structure's]()
+* [Templating engine](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Templating-engine)
+* [Application & Database structure's](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Application-&-Database-structure's)
 
 ## Client-side | 
 * [Progressive Enhancement]()
