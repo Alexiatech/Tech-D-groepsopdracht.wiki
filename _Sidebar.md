@@ -5,6 +5,7 @@
 * [Feature Process Explained]()
 
 ## Team Configuration | 
+* [Rules]()
 * [Version Control]()
 * [Local Dev Environment]()
 * [Planning tools]()
