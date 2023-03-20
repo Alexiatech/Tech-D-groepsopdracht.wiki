@@ -1,0 +1,1 @@
+Op deze page kan je de afgesproken regels tussen de teamleden terug vinden.
