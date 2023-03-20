@@ -1,4 +1,4 @@
-# Welkom op de WIKI van groep TECH-D 2022-2023! 
+# Welkom op de WIKI van groep `TECH-D 2022-2023`! 
 
 Kom hier meer te weten over onze team opdracht waarin we een applicatie moeten maken, waarin we onze eigen gemaakte features in de individuele opdracht toepassen & bundellen. Hieronder heb je een korte overzicht wie welke feature maakt:
 
