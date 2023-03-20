@@ -5,7 +5,7 @@
 * [Feature Process Explained]()
 
 ## Team Configuration | 
-* [Rules]()
+* [Rules](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Rules)
 * [Version Control]()
 * [Local Dev Environment]()
 * [Planning tools]()
