@@ -6,6 +6,8 @@
 
 * [Trello](https://trello.com/b/WXOMdFW2/tech-d-groepsopdracht)
 
+* [Figma]
+
 ### Algemene communicatie over de lessen en belangrijke nieuwtjes
 
 * Whatsapp
