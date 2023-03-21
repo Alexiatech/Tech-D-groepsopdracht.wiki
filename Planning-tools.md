@@ -6,7 +6,7 @@
 
 * [Trello](https://trello.com/b/WXOMdFW2/tech-d-groepsopdracht)
 
-* [Figma]
+* [Figma](https://www.figma.com/file/N8Iznx3Juxzn3gKqX4mZSh/MovieMates?node-id=0%3A1&t=4onS2xgqgwGcH8FN-1)
 
 ### Algemene communicatie over de lessen en belangrijke nieuwtjes
 
