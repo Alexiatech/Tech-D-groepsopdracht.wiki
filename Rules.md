@@ -1,1 +1,41 @@
 Op deze page kan je de afgesproken regels tussen de teamleden terug vinden.
+
+## De regels
+
+
+### Algemene rules 
+
+1. Als we functies schrijven dan schrijven we dat op de camelCase manier
+> Voorbeeld: dierenTuin, groteSchool. Het tweede woord in de functie krijgt een hoofdletter.
+
+2. Als we een functie schrijven gebruiken we single quotes '' en GEEN ""
+```
+const Hallo =>
+```
+3. Commentaar bij je code schrijven in het Nederlands
+```
+// Hier schrijf je dan het commentaar 
+```
+
+4. We sluiten onze code af met een: `;`
+
+5. Drie spaties tussen de elementen
+
+6. De branches krijgen een specifieke naam die over een functionaliteit gaat
+
+
+### Linters
+
+1. [ESLint](https://eslint.org/)
+2. [indent-rainbow](https://marketplace.visualstudio.com/items?itemName=oderwat.indent-rainbow)
+
+### Formatters
+
+1. []
+
+### Commits
+
+1. Vermeld altijd een korte beschrijving wat de commit inhoudt
+
+2. Je werkt vanuit jouw eigen `BRANCH`.
+> Dit zal voornamelijk de branch zijn waar we aan onze eigen functionaliteiten werken.
