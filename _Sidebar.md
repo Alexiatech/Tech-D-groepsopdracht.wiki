@@ -13,8 +13,8 @@
 * [Linters and Standards](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Linters-and-Standards)
 
 ## Progress
-* Week 1
-* Week 2
+* [Week 1](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Week-1)
+* [Week 2](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/week-2)
 
 ## Feature's | 
 * [Liken - Thijmen](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Liken---Thijmen)
