@@ -9,12 +9,6 @@ We hebben deze onderstaande [stijlgids](https://github.com/Alexiatech/Tech-D-gro
 
 ## HiFi
 
-#### Waarom HiFi?
-
-* Om mij een duidelijk beeld te geven van de potentie
-* Meer details, meer duidelijkheid van mijn applicatie. Waardoor ik tijdens het process op eventuele inspiratie kan komen voor verbeteringen.
-* Ik maak het hierdoor makkelijker voor mezelf.
-
 ![HiFi1](https://user-images.githubusercontent.com/118122875/227160733-72b9bd5e-cb90-4b13-910b-f5ecc3c980ec.jpg)
 ![HiFi2](https://user-images.githubusercontent.com/118122875/227160730-2916689c-3b6b-43be-a143-ef2736e4c604.jpg)
 ![HiFi3](https://user-images.githubusercontent.com/118122875/227160718-90c9a1c7-4746-4945-b0b6-4e4b3c7be2d3.jpg)
