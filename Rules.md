@@ -32,7 +32,7 @@ Zoveel mogelijk in onze feature branches commit's maken en een pull request doen
 
 ### Formatters
 
-1. []
+1. [Prettier](https://prettier.io/)
 
 ### Commits
 
