@@ -2,7 +2,7 @@ Voor de styling hebben wij samen ervoor gekozen om roots te gebruiken voor de kl
 
 gebruikte Roots: 
 
-:root 
+
     /* colors */
     * background-color: #1A1720; /* dit is de achtergrond kleur */
     * button-color:  #6337C1; /* deze kleur is voor de buttons */
