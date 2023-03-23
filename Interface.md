@@ -1,6 +1,6 @@
 Op deze pagina laten we onze wireframes zien, en hoe wij uiteindelijk op het eindrestulaat zijn gekomen. Deze wireframes zijn uitgewerkt door Lynn, zij heeft hiervoor [figma](https://www.figma.com/file/N8Iznx3Juxzn3gKqX4mZSh/MovieMates?node-id=0%3A1&t=4onS2xgqgwGcH8FN-1) gebruikt. 
 
-We hebben deze onderstaande [stijlgids]() gebruikt om de HiFi te stijlen.
+We hebben deze onderstaande [stijlgids](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Design-&-Styling) gebruikt om de HiFi te stijlen.
 
 ## LoFi
 ![LoFi3](https://user-images.githubusercontent.com/118122875/227163599-ee21ed6b-c4ac-4761-9c4f-7769528b0460.jpg)
