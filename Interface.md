@@ -1,9 +1,9 @@
 Op deze pagina laten we onze wireframes zien, en hoe wij uiteindelijk op het eindrestulaat zijn gekomen. Deze wireframes zijn uitgewerkt door Lynn, zij heeft hiervoor [figma]() gebruikt.
 
 ## LoFi
-![LoFi1](https://user-images.githubusercontent.com/118122875/227163602-79eed914-5ac8-4371-9543-96251affa838.jpg)
-![LoFi2](https://user-images.githubusercontent.com/118122875/227163594-73b424ac-3796-4c85-a76e-c6349f63c3e2.jpg)
 ![LoFi3](https://user-images.githubusercontent.com/118122875/227163599-ee21ed6b-c4ac-4761-9c4f-7769528b0460.jpg)
+![LoFi2](https://user-images.githubusercontent.com/118122875/227163594-73b424ac-3796-4c85-a76e-c6349f63c3e2.jpg)
+![LoFi1](https://user-images.githubusercontent.com/118122875/227163602-79eed914-5ac8-4371-9543-96251affa838.jpg)
 
 ## HiFi
 
