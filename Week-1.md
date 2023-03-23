@@ -1,6 +1,5 @@
-Lees hier over het process per vak.
+## Lees hier over het process per vak.
 
-<details>
 <summary>Week 1</summary>
 * Read.me ingevoegd
 * Concept bedacht
@@ -11,4 +10,3 @@ Lees hier over het process per vak.
 * Screendesigns gemaakt
 * Project opgezet
 * Allemaal de branche opdracht gemaakt
-</details>
