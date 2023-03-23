@@ -9,9 +9,7 @@ Op deze page kan je de afgesproken regels tussen de teamleden terug vinden.
 > Voorbeeld: dierenTuin, groteSchool. Het tweede woord in de functie krijgt een hoofdletter.
 
 2. Als we een functie schrijven gebruiken we single quotes '' en GEEN ""
-```
-const Hallo =>
-```
+
 3. Commentaar bij je code schrijven in het Nederlands
 ```
 // Hier schrijf je dan het commentaar 
