@@ -24,6 +24,10 @@ const Hallo =>
 6. De branches krijgen een specifieke naam die over een functionaliteit gaat
 
 
+### Branches
+
+Zoveel mogelijk in onze feature branches commit's maken en een pull request doen naar de main branch. Zodat de wijzigingen klein en overzichtelijk blijven
+
 ### Linters
 
 1. [ESLint](https://eslint.org/)
