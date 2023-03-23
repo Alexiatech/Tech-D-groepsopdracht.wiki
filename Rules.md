@@ -9,8 +9,8 @@ Op deze page kan je de afgesproken regels tussen de teamleden terug vinden.
 
 2. Als we een functie schrijven gebruiken we single quotes '' en GEEN ""
 ```Javascript
-const voorbeeld goed = document.querySelector('goed');
-const voorbeeld fout = document.querySelector("fout");
+const voorbeeldGoed = document.querySelector('goed');
+const voorbeeldFout = document.querySelector("fout");
 ```
 
 3. Commentaar bij je code schrijven in het Nederlands
