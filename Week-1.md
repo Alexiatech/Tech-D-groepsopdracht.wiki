@@ -16,3 +16,6 @@
 
 Deze week zijn we begonnen met het uitdenken van het concept en hebben we deze zoveel mogelijk uitgewerkt zodat we aan de slag konden gaan met de code. Op dit moment zijn wij bezig met het opzetten van het project zodat iedereen straks zelfstandig aan hun eigen feature kunnen werken. Echter lopen we tegen wat problemen aan, een paar leden uit onze groep kunnen niet committen waardoor we nog niet samen kunnen werken op GitHub. We willen deze week het regelen en gaan nu alvast apart aan de slag met het uitwerken van de screendesigns in HTML.
 
+![b988dd59-7ed3-4413-9daf-a011fe6e836e](https://user-images.githubusercontent.com/47858242/227210961-f027c8c3-954c-423a-87ed-9c0e79f30ae2.JPG)
+
+
