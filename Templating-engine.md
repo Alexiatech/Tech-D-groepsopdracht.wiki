@@ -1,1 +1,3 @@
-/
+We moeten natuurlijk ook 1 gezamelijke javascript templating engine gebruiken. In onze project groep hebben Lars en Youri [handlebars](https://handlebarsjs.com/) gebruikt voor hun individuele project, Thijmen, Alexia en Lynn hebben [EJS](https://ejs.co/) gebruikt. We hebben na een kort overleg over de verschillen besloten om [EJS](https://ejs.co/) te gebruiken, puur omdat er meer leden van ons groepje EJS ervaring hebben.
+
+We hebben afgesproken om elkaar goed te helpen bij het maken van EJS templates, voornamelijk bij Lars en Youri omdat zij hier natuurlijk geen ervaring in hebben. Met de korte tijd die we hebben om deze applicatie in elkaar te zetten kan het best overweldigend zijn. 
