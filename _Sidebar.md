@@ -1,5 +1,6 @@
 ## Concept | 
 * [Idea & Concept](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Idea-&-Concept)
+* [Requirements](https://github.com/MrSmarto/BLOKTECH23/wiki/Requirements)
 * [Design & Styling](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Design-&-Styling)
 * [Interface](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Interface)
 * [Feature Process Explained](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Feature-Process-Explained)
