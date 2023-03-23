@@ -2,7 +2,6 @@ Op deze page kan je de afgesproken regels tussen de teamleden terug vinden.
 
 ## De regels
 
-
 ### Algemene rules 
 
 1. Als we functies schrijven dan schrijven we dat op de camelCase manier
@@ -19,7 +18,6 @@ Op deze page kan je de afgesproken regels tussen de teamleden terug vinden.
 5. Drie spaties tussen de elementen
 
 6. De branches krijgen een specifieke naam die over een functionaliteit gaat
-
 
 ### Branches
 
