@@ -19,6 +19,8 @@ Op deze page kan je de afgesproken regels tussen de teamleden terug vinden.
 
 6. De branches krijgen een specifieke naam die over een functionaliteit gaat
 
+7. We gebruiken de [ROOT](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Root-CSS) configuraties om een consistente CSS stijling te gebruiken
+
 ### Branches
 
 Zoveel mogelijk in onze feature branches commit's maken en een pull request doen naar de main branch. Zodat de wijzigingen klein en overzichtelijk blijven
