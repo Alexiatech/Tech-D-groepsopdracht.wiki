@@ -1,6 +1,4 @@
-## Lees hier over het process per vak.
-
-### Week 1
+## Week 1
 
 * Read.me ingevoegd
 * Concept bedacht
@@ -12,7 +10,7 @@
 * Project opgezet
 * Allemaal de branche opdracht gemaakt
 
-#### Opsomming
+### Opsomming
 
 Deze week zijn we begonnen met het uitdenken van het concept en hebben we deze zoveel mogelijk uitgewerkt zodat we aan de slag konden gaan met de code. Op dit moment zijn wij bezig met het opzetten van het project zodat iedereen straks zelfstandig aan hun eigen feature kunnen werken. Echter lopen we tegen wat problemen aan, een paar leden uit onze groep kunnen niet committen waardoor we nog niet samen kunnen werken op GitHub. We willen deze week het regelen en gaan nu alvast apart aan de slag met het uitwerken van de screendesigns in HTML.
 
