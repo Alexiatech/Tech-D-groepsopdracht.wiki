@@ -12,6 +12,10 @@
 * [Planning tools](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/planning-tools)
 * [Linters and Standards](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Linters-and-Standards)
 
+## Progress
+* Week 1
+* Week 2
+
 ## Feature's | 
 * [Liken - Thijmen](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Liken---Thijmen)
 * [Registreren - Alexia](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Registreren---Alexia)
