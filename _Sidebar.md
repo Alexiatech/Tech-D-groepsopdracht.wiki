@@ -34,5 +34,3 @@
 
 ## Summary & Metadata | 
 * [Resources](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Resources)
-* [Teamwork](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Teamwork)
-
