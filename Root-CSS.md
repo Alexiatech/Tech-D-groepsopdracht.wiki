@@ -1,4 +1,4 @@
-Voor de styling hebben wij samen ervoor gekozen om roots te gebruiken voor de kleuren en de font, zodat de styling consistent blijft op de applicatie. 
+Voor de styling hebben wij er samen voor gekozen om roots te gebruiken voor de kleuren en de font, zodat de styling consistent blijft op de applicatie. Als voorbeeld styling hadden wij wireframes gemaakt en daar besproken welke kleuren wij willen gebruiken. Dit hebben wij omgezet in CSS zodat wij gemakkelijk bij de gebruikte styling kunnen komen. 
 
 gebruikte Roots: 
 
