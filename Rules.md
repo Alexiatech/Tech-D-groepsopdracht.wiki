@@ -8,12 +8,27 @@ Op deze page kan je de afgesproken regels tussen de teamleden terug vinden.
 > Voorbeeld: dierenTuin, groteSchool. Het tweede woord in de functie krijgt een hoofdletter.
 
 2. Als we een functie schrijven gebruiken we single quotes '' en GEEN ""
+```Javascript
+const voorbeeld goed = document.querySelector('goed');
+const voorbeeld fout = document.querySelector("fout");
+```
 
 3. Commentaar bij je code schrijven in het Nederlands
 ```
 // Hier schrijf je dan het commentaar 
 ```
 4. We sluiten onze code af met een: `;`
+```css
+Goed {
+    margin-bottom: 7em;
+    }
+```
+
+```css
+fout {
+    margin-bottom: 7em
+    }
+```
 
 5. Vier spaties tussen de elementen
 
