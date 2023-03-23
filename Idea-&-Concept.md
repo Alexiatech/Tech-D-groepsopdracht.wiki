@@ -4,7 +4,7 @@ Er kwam eigenlijk al heel snel omhoog tijdens onze besprekingen dat we iets woud
 
 De applicatie heet: `MovieMatch` terwijl we eerst MovieMates hadden bedacht. MovieMatch past iets beter bij het concept omdat we natuurlijk wel de opdracht hebben gekregen om een `matching` applicatie te maken. MovieMatch is een applicatie waar gebruikers een persoonlijk profiel kan aanmaken en opzoek kan gaan naar de perfecte, leukse, grappigste, engste en spannendste film waar die op dat moment zin in heeft. Vanuit de homepagina krijgt ziet de gebruiker verschillende lijsten van films waar die een keuze uit kan maken. Vervolgens kan de gebruiker meer informatie over deze film terug vinden en als die overtuigd is de film ook echt kan afspelen of opslaan. Alle opgeslagen films worden weergeven in een lijst in de homepagina. Mocht de gebruiker niet goed weten wat voor film bij hem past dan kan de gebruiker heel gemakkelijk via de `MovieMatch` functie een film vinden die is afgestemd (gefilterd) op zijn voorkeuren. Eenmaal door alle stappen krijgt de gebruiker een lijst van films die worden aangeraden bij zijn voorkeuren. Daarnaast kan de gebruiker ook heel gemakkelijk via de account pagina zijn persoonlijke gegevens veranderen.
 
-## De features in MoveMatch
+## De features in MovieMatch
 
 1. Inloggen/registreren 
 2. Films opslaan/verwijderen
