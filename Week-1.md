@@ -1,6 +1,6 @@
 ## Lees hier over het process per vak.
 
-<summary>Week 1</summary>
+### Week 1
 * Read.me ingevoegd
 * Concept bedacht
 * Requirements opgesteld applicatie
