@@ -1,19 +1,15 @@
 Lees hier over het process per vak.
 
 <details>
-<summary>Project Tech</summary>
+<summary>Week 1</summary>
 <br>
-This is how you dropdown.
-</details>
-
-<details>
-<summary>Frontend Development</summary>
-<br>
-This is how you dropdown.
-</details>
-
-<details>
-<summary>Backend Development</summary>
-<br>
-This is how you dropdown.
+- Read.me ingevoegd
+- Concept bedacht
+- Requirements opgesteld applicatie
+- Rules opgesteld programmeren
+- Commit plan gemaakt
+- Styleguide gemaakt 
+- Screendesigns gemaakt
+- Project opgezet
+- Allemaal de branche opdracht gemaakt
 </details>
