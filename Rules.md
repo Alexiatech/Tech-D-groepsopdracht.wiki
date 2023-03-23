@@ -14,7 +14,6 @@ Op deze page kan je de afgesproken regels tussen de teamleden terug vinden.
 ```
 // Hier schrijf je dan het commentaar 
 ```
-
 4. We sluiten onze code af met een: `;`
 
 5. Drie spaties tussen de elementen
