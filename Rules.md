@@ -30,15 +30,33 @@ fout {
     }
 ```
 
-5. Vier spaties tussen de elementen
+5. Vier spaties tussen de elementen, waardoor het overzichtelijk wordt
 
-6. De branches krijgen een specifieke naam die over een functionaliteit gaat
+```css
+/*********/
+/* Eerste styling */
+/*********/
+
+@font-face {
+    font-family: 'Red Hat Display', sans-serif;
+    src: url(../fonts/RedHatDisplay-Regular.woff);
+}
+
+
+
+
+/**************/
+/* Tweede styling */
+/**************/
+```
+
+6. De [branches](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Branches) krijgen een specifieke naam die over een functionaliteit gaat
 
 7. We gebruiken de [ROOT](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Root-CSS) configuraties om een consistente CSS stijling te gebruiken
 
 ### Branches
 
-Zoveel mogelijk in onze feature branches commit's maken en een pull request doen naar de main branch. Zodat de wijzigingen klein en overzichtelijk blijven
+Zoveel mogelijk in onze feature [branches](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Branches) commit's maken en een pull request doen naar de main branch. Zodat de wijzigingen klein en overzichtelijk blijven
 
 ### Linters
 
