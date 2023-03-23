@@ -1,13 +1,5 @@
-<details open>
-<summary>### Project tech</summary>
+<details>
+<summary>How do I dropdown?</summary>
 <br>
-Test
-
-<summary>### Frontend Development</summary>
-<br>
-Test2
-
-<summary>### Backend Development</summary>
-<br>
-Test3
+This is how you dropdown.
 </details>
