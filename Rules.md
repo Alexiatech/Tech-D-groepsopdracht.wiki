@@ -15,7 +15,7 @@ Op deze page kan je de afgesproken regels tussen de teamleden terug vinden.
 ```
 4. We sluiten onze code af met een: `;`
 
-5. Drie spaties tussen de elementen
+5. Vier spaties tussen de elementen
 
 6. De branches krijgen een specifieke naam die over een functionaliteit gaat
 
