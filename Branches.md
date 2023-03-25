@@ -40,3 +40,9 @@ Youri: pagina's 7-10
 Lynn: pagina's 11-12
 * [Branch: Profiel---Lynn](https://github.com/Alexiatech/Tech-D-groepsopdracht/tree/Profiel---Lynn)
 * [Branch: Profiel-bewerken---Lynn](https://github.com/Alexiatech/Tech-D-groepsopdracht/tree/Profiel-bewerken---Lynn)
+
+`Voorbeeld`
+<img width="1218" alt="Screenshot 2023-03-25 at 14 10 24" src="https://user-images.githubusercontent.com/118122875/227719166-36556dac-c9aa-43a4-8518-3364c8049f79.png">
+
+
+
