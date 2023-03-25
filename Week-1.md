@@ -18,4 +18,5 @@ Deze week zijn we begonnen met het uitdenken van het concept en hebben we deze z
 
 Gelukkig hebben we bovenstaand probleem kunnen oplossen door hulp van de leraren en Quinten Kok uit de TEC1 klas. Elk lid die dit probleem had moest een SSH key aanmaken, eenmaal als we een token hadden dan moest Alexia de github master deze key in de respository verwerken. 
 
+<img width="676" alt="Screenshot 2023-03-25 at 09 05 17" src="https://user-images.githubusercontent.com/118122875/227705463-d9d27a1f-395a-4cb0-9b5e-1b6a1f802aea.png">
 
