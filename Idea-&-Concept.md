@@ -6,8 +6,8 @@ De applicatie heet: `MovieMatch` terwijl we eerst MovieMates hadden bedacht. Mov
 
 ## De features in MovieMatch
 
-1. Inloggen/registreren 
-2. Films opslaan/verwijderen
-3. Films vinden door de MovieMatch feature(filteren)
-4. Filteren op films via de homepagina
-5. Account gegevens kunnen aanpassen
+1. Inloggen/registreren (door Alexia)
+2. Films opslaan/verwijderen (door Thijmen)
+3. Films vinden door de MovieMatch feature(filteren) (door Lars)
+4. Filteren op films via de homepagina (door Youri)
+5. Account gegevens kunnen aanpassen (door Lynn)
