@@ -1,5 +1,6 @@
 ## Concept | 
 * [Idea & Concept](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Idea-&-Concept)
+* [Minimum Viable Product (MVP)](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Minimum-Viable-Product-(MVP))
 * [Requirements](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Requirements)
 * [Design & Styling](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Design-&-Styling)
 * [Interface](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Interface)
