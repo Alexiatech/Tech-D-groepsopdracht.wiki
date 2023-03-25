@@ -4,7 +4,7 @@ Een Minimum Viable Product (MVP) is de eerste versie van een product of dienst d
 
 ## Waarom een MVP?
 
-Wij werken met de [Scrum](https://agilescrumgroup.nl/wat-is-scrum-methode/) methode wat inhoudt dat we wekelijkse sprinten maken, deze houden we bij in: [Planning tools](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/planning-tools). Door deze methode te gebruiken krijgen we op korte termijn snel feedback van de [stakeholders](). Wij hebben voornamelijk onderzoek gedaan naar MVP, helaas is het niet reeel voor ons om alles zo snel in deze korte twee weken op de correcte manier uit te voeren. Toch leggen we je graag uit hoe en waarom MVP zo handig kan zijn.
+Wij werken met de [Scrum](https://www.scrumcompany.nl/wat-is-scrum/) methode wat inhoudt dat we wekelijkse sprinten maken, deze houden we bij in: [Planning tools](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/planning-tools). Door deze methode te gebruiken krijgen we op korte termijn snel feedback van de [stakeholders](). Wij hebben voornamelijk onderzoek gedaan naar MVP, helaas is het niet reeel voor ons om alles zo snel in deze korte twee weken op de correcte manier uit te voeren. Toch leggen we je graag uit hoe en waarom MVP zo handig kan zijn.
 
 ### Hoe hebben werkt het en hoe hebben wij het toegepast
 
