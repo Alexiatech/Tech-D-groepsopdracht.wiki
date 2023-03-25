@@ -1,0 +1,1 @@
+Wiki for Blok Tech team opdracht TECH-D | Thijmen Smart, Alexia Wiersma, Lynn Wolters, Lars van Veldhuizen & Youri Langenberg |
