@@ -20,6 +20,23 @@ We zullen voor elke pagina een aparte branche aanmaken en deze verdelen onder de
 
 Mochten sommige features elkaar nodig hebben dan kunnen we dit via github gemakkelijk communiceren.
 
-### Verdeling 
+### Verdeling braches & pagina's
 
+Alexia: pagina's 1-2
+* [Branch: Sign-Up---Alexia](https://github.com/Alexiatech/Tech-D-groepsopdracht/tree/Sign-Up---Alexia)
+* [Branch: Register---Alexia](https://github.com/Alexiatech/Tech-D-groepsopdracht/tree/Register---Alexia)
 
+Thijmen: pagina's 3-4
+* [Branch: Home---Thijmen](https://github.com/Alexiatech/Tech-D-groepsopdracht/tree/Home---Thijmen)
+* [Branch: Movie-Page---Thijmen](https://github.com/Alexiatech/Tech-D-groepsopdracht/tree/Movie-Page---Thijmen)
+
+Lars: pagina's 5-6
+* [Branch: Movies-liked---Lars](https://github.com/Alexiatech/Tech-D-groepsopdracht/tree/Movies-liked---Lars)
+* [Branch: Movies-liked-(deleted)---Lars](https://github.com/Alexiatech/Tech-D-groepsopdracht/tree/Movies-liked-(deleted)---Lars)
+
+Youri: pagina's 7-10
+* [Branch: MovieMatcher-1-4---Youri](https://github.com/Alexiatech/Tech-D-groepsopdracht/tree/MovieMatcher-1-4---Youri)
+
+Lynn: pagina's 11-12
+* [Branch: Profiel---Lynn](https://github.com/Alexiatech/Tech-D-groepsopdracht/tree/Profiel---Lynn)
+* [Branch: Profiel-bewerken---Lynn](https://github.com/Alexiatech/Tech-D-groepsopdracht/tree/Profiel-bewerken---Lynn)
