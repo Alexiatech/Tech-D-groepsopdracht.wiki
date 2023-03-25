@@ -5,7 +5,6 @@
 * [Requirements](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Requirements)
 * [Design & Styling](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Design-&-Styling)
 * [Interface](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Interface)
-* [Feature Process Explained](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Feature-Process-Explained)
 
 ## Team Configuration | 
 * [Rules](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Rules)
