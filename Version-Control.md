@@ -1,6 +1,10 @@
 Version Control is een essentieel programma voor het opslaan van bestanden, zoals bijvoorbeeld een website die je aan het bouwen bent. Door gebruik te maken van Git, kun je eenvoudig en veilig je werk uploaden naar de repository en verder werken aan de vernieuwde versie van je webapplicatie op je lokale computer.
 
-Een belangrijk aspect van het werken met Git is het gebruik van branches. Dit stelt jou en andere collaborators in staat om te werken aan verschillende versies van de code, zonder elkaar in de weg te zitten. Elke collaborator kan een eigen branch maken, waarin ze aan hun eigen onderdelen van de code kunnen werken
+Een belangrijk aspect van het werken met Git is het gebruik van branches. Dit stelt jou en andere collaborators in staat om te werken aan verschillende versies van de code, zonder elkaar in de weg te zitten. Elke collaborator kan een eigen branch maken, waarin ze aan hun eigen onderdelen van de code kunnen werken.
+![Git And Github Version Control](https://user-images.githubusercontent.com/118124953/228311987-e740411c-17e2-4e23-8415-aa9ad979e7e6.png)
+
+
+
 
 ## GIT
 
