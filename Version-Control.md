@@ -17,22 +17,12 @@ Als groep hebben wij afgesproken om je werkt te comitten/pushen naar GitHub als 
 
 
 ## Git toepassen
-Je project uploaden naar Github branch Stap voor stap:
 
-Je gaat naar je terminal
 
-Hier kom je bij het begin van je terminal waar je nog niet in een map zit. Door te plaatsen kan je alle mappen zien waar je naar toe kan (Je begint bij je finder opening scherm).
+Wij hebben er voor gekozen om te pushen op de visual studio code zelf. via de de source control kan de verandering in de code gemakkelijk pushen naar onze GitHub. 
 
-Daarna ga je via je terminal de map zoeken en aan spreken met zodat in dat mapje komt.
+Je project uploaden/pushen naar Github branch Stap voor stap:
 
-Als je bij dat mapje bent kan je de commando gebruiken om te kijken of er iets is aangepast <dan wordt de text groen).
 
-Met de commando <git commit -m “bericht”> in het bericht schrijf je wat je hebt verandert in het bestand. Zodat je weet voor de volgende keer wat de aanpassingen zijn met het nieuwe bestand.
-
-Met de commando <git remote -v> krijg je de link van je GitHub te zien met welke repositori hij gekoppeld is.
-
-Om je map naar GitHub te zetten moet je comando < git push> als je deze uitvoert zie je in eerste instantie geen feedback op je terminal maar dat is juist een goed teken want dan betekend het dat je map je is geüpdatet op GitHub.
-
-Als je naar je account gaat van GitHub zie je de aanpassingen die hebt uitgevoerd in je terminal.
 
 
