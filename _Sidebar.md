@@ -8,6 +8,7 @@
 
 ## Team Configuration | 
 * [Rules](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Rules)
+* [Routes](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Routes)
 * [Branches](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Branches)
 * [Root](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Root-CSS)
 * [Version Control](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Version-Control)
