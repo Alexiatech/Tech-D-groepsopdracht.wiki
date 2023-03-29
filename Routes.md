@@ -52,5 +52,5 @@ Hierdoor hoeven we dus niet in de unieke routes:
 * app.post
 * app.delete
 * app.put
-.
+
 te gebruiken, omdat deze informatie direct naar de server.js gestuurd wordt zolang we die in de `server.js` definieeren
