@@ -6,3 +6,11 @@ Voor dit project hebben wij als groep besloten om in visual studio code. Iederee
 
 
 ## Gebruikte Extensions 
+
+Beautify : zorgt dat de code duidelijk goed staat. (Het lost onze kleine foutjes op).
+
+ESlint: Controleert je javaScript-code en geeft je feedback wanneer er een bug is de code zit. Het vertelt je precies in welke regel de bug zit in je javaScript-code.
+
+Live server: zorgt ervoor dat je live je aanpassingen kan kijken op het pagina. Zonder dat je het moet refreshen.
+
+W3C Web Validator: controleert je code en geeft je feedback wanneer je bug in de code zit en laat zien waar deze bug zit.
