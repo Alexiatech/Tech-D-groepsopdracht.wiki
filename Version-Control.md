@@ -27,13 +27,13 @@ Je project uploaden/pushen naar Github branch Stap voor stap:
 Eerst ga je naar de source controle.
 <img width="461" alt="Screenshot 2023-03-29 at 00 03 16" src="https://user-images.githubusercontent.com/118124953/228381208-f167f791-b649-49bb-a464-13e3c0566e01.png">
 
-daarna zie je de changes die zijn toegepast. dan druk je op het plus knopje om de te comfirmen wat je wilt pushen. 
+Daarna zie je de changes die zijn toegepast. dan druk je op het plus knopje om de te comfirmen wat je wilt pushen. 
 <img width="461" alt="Screenshot 2023-03-29 at 00 04 26" src="https://user-images.githubusercontent.com/118124953/228381221-93bf0868-4a90-4b72-b6ba-e83c41dc58a8.png">
 
-
+Je kan dan een message al schrijven voor dat je het gaat committen. 
 <img width="461" alt="Screenshot 2023-03-29 at 00 05 39" src="https://user-images.githubusercontent.com/118124953/228381264-237a8d22-2d36-48f6-9e53-dc3544595825.png">
 
-
+Daarna ga je naar committen. 
 <img width="461" alt="Screenshot 2023-03-29 at 00 15 54" src="https://user-images.githubusercontent.com/118124953/228381293-673ff614-1e5e-44de-b861-e2a4bdea914f.png">
 
 
