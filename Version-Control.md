@@ -24,21 +24,22 @@ Wij hebben er voor gekozen om te pushen op de visual studio code zelf. via de de
 Je project uploaden/pushen naar Github branch Stap voor stap:
 
 
-Eerst ga je naar de source controle.
+Eerst ga je naar de source controle.<br>
 <img width="461" alt="Screenshot 2023-03-29 at 00 03 16" src="https://user-images.githubusercontent.com/118124953/228381208-f167f791-b649-49bb-a464-13e3c0566e01.png">
 
-Daarna zie je de changes die zijn toegepast. dan druk je op het plus knopje om de te comfirmen wat je wilt pushen. 
+Daarna zie je de changes die zijn toegepast. dan druk je op het plus knopje om de te comfirmen wat je wilt pushen. <br>
 <img width="461" alt="Screenshot 2023-03-29 at 00 04 26" src="https://user-images.githubusercontent.com/118124953/228381221-93bf0868-4a90-4b72-b6ba-e83c41dc58a8.png">
 
-Je kan dan een message al schrijven voor dat je het gaat committen. 
+Je kan dan een message al schrijven voor dat je het gaat committen. <br>
 <img width="461" alt="Screenshot 2023-03-29 at 00 05 39" src="https://user-images.githubusercontent.com/118124953/228381264-237a8d22-2d36-48f6-9e53-dc3544595825.png">
 
-Daarna ga je naar committen. 
+Daarna ga je naar committen.<br>
 <img width="461" alt="Screenshot 2023-03-29 at 00 15 54" src="https://user-images.githubusercontent.com/118124953/228381293-673ff614-1e5e-44de-b861-e2a4bdea914f.png">
 
-
+daarna kan je de branch pullen zodat je wel alle nieuwe content hebt.
 <img width="461" alt="Screenshot 2023-03-29 at 00 06 33" src="https://user-images.githubusercontent.com/118124953/228381600-7ddd7a07-4519-4e72-8b67-83c8990698fd.png">
 
+daarna kan je hem pushen naar GitHub. 
 <img width="461" alt="Screenshot 2023-03-29 at 00 09 19" src="https://user-images.githubusercontent.com/118124953/228381615-f13f7184-b283-402a-87d1-9e21c085a300.png">
 
 <img width="461" alt="Screenshot 2023-03-29 at 00 17 20" src="https://user-images.githubusercontent.com/118124953/228381648-4eecbf55-8c00-453c-9aa9-7323451de837.png">
