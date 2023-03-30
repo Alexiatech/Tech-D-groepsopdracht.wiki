@@ -42,7 +42,7 @@ daarna kan je de branch pullen zodat je wel alle nieuwe content hebt.
 daarna kan je hem pushen naar GitHub.<br>
 <img width="461" alt="Screenshot 2023-03-29 at 00 09 19" src="https://user-images.githubusercontent.com/118124953/228381615-f13f7184-b283-402a-87d1-9e21c085a300.png">
 
-
+Als alles goed is gegaan dan wordt er laten zien dat er geen changes zijn omdat je net verandering hebt gepushed naar de GitHub. <br>
 <img width="461" alt="Screenshot 2023-03-29 at 00 17 20" src="https://user-images.githubusercontent.com/118124953/228381648-4eecbf55-8c00-453c-9aa9-7323451de837.png">
 
 
