@@ -23,8 +23,11 @@ Wij hebben er voor gekozen om te pushen op de visual studio code zelf. via de de
 
 Je project uploaden/pushen naar Github branch Stap voor stap:
 
+
+Eerst ga je naar de source controle.
 <img width="461" alt="Screenshot 2023-03-29 at 00 03 16" src="https://user-images.githubusercontent.com/118124953/228381208-f167f791-b649-49bb-a464-13e3c0566e01.png">
 
+daarna zie je de changes die zijn toegepast. dan druk je op het plus knopje om de te comfirmen wat je wilt pushen. 
 <img width="461" alt="Screenshot 2023-03-29 at 00 04 26" src="https://user-images.githubusercontent.com/118124953/228381221-93bf0868-4a90-4b72-b6ba-e83c41dc58a8.png">
 
 
