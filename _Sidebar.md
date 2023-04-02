@@ -21,7 +21,7 @@
 * [Week 2](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/week-2)
 
 ## Feature's | 
-* [Liken - Thijmen](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Liken---Thijmen)
+* [Opslaan/Verwijderen (liken) - Thijmen](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Liken---Thijmen)
 * [Registreren - Alexia](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Registreren---Alexia)
 * [Profiel aanmaken - Lynn](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Registreren---Alexia)
 * [Filteren - Lars](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Filteren---Lars)
