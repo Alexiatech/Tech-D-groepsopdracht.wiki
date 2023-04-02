@@ -45,12 +45,12 @@ app.use(homeRoutes);
 
 ```
 
-Hierdoor hoeven we dus niet in de unieke routes: 
+In deze speciale route bestanden gebruiken we router. ipv app.
 
-* app.use
-* app.get
-* app.post
-* app.delete
-* app.put
+* router.use       =      app.use
+* router.get       =      app.get
+* router.post      =      app.post
+* router.delete    =      app.delete
+* router.put.use   =      app.use
 
 te gebruiken, omdat deze informatie direct naar de server.js gestuurd wordt zolang we die in de `server.js` definieeren
