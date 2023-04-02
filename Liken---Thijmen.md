@@ -1,3 +1,48 @@
+
+## EJS (HTML) Structuur
+
+### `Home.ejs`
+
+Deze pagina is een homepagina voor onze app "MovieMatcher". De belangrijkste functionaliteiten van deze pagina zijn:
+
+1. Navigatiebalk: Bovenaan de pagina is een navigatiebalk met links naar verschillende delen van de website. De links worden weergegeven met iconen voor home, zoeken, chat en profiel.
+
+2. Zoekbalk: Er is een zoekbalk waarmee gebruikers naar films kunnen zoeken door een zoekterm in te voeren en op de zoekknop te klikken.
+
+3. Welkomstbericht: Er is een welkomstbericht dat de gebruiker (TEC1-D) begroet en hen uitnodigt om een film te kiezen om te bekijken.
+
+4. MovieMatcher-knop: Er is een knop die de gebruiker doorverwijst naar een pagina waar ze de "MovieMatcher" kunnen proberen, een hulpmiddel dat hen helpt bij het vinden van een film om te kijken.
+
+5. Opgeslagen films: Dit gedeelte toont een lijst met films die de gebruiker eerder heeft opgeslagen. Als er geen films zijn opgeslagen, wordt er een afbeelding getoond die de gebruiker uitnodigt om films toe te voegen.
+
+6. Filmlijst per genre: In dit gedeelte worden films per genre weergegeven, zoals Actie, Cartoon, Horror en Sport. Elk genre heeft zijn eigen lijst met filmitems, waarbij elke film wordt weergegeven met een afbeelding, titel en een link naar de filmpagina.
+
+7. Scriptkoppeling: De pagina bevat ook een verwijzing naar een JavaScript-bestand (savedMovies.js) dat mogelijk aanvullende functionaliteit biedt die niet direct zichtbaar is in de HTML-code.
+
+8. De pagina is ontworpen om gebruikers te helpen bij het ontdekken en opslaan van films, en om hen te begeleiden bij het vinden van een film om te kijken op basis van hun voorkeuren.
+
+### moviePage.ejs:
+
+Deze pagina biedt verschillende functionaliteiten die verband houden met een specifieke film. Hieronder staan de belangrijkste functionaliteiten:
+
+1. Navigatie: Er is een navigatiebalk bovenaan de pagina met links naar de homepagina, zoekfunctie, chatfunctie en het gebruikersprofiel.
+
+2. Filmtitel en poster: De filmtitel wordt prominent weergegeven, samen met een afbeelding van de filmposter.
+
+3. Beoordelingssysteem: Gebruikers kunnen een film beoordelen met behulp van een sterrensysteem. Ze kunnen kiezen uit 0 tot 5 sterren.
+
+4. Beschrijving en extra informatie: Er wordt een korte beschrijving van de film weergegeven, met de mogelijkheid om op "Lees meer" te klikken om de volledige beschrijving te lezen. Onder de beschrijving worden ook het genre en de beschikbare talen van de film weergegeven.
+
+5. "Play Movie" en "Add to 'Movies You Like'" knoppen: Gebruikers kunnen op de "Play Movie" knop klikken om de film af te spelen, en op de "Add to 'Movies You Like'" knop om de film toe te voegen aan hun persoonlijke lijst met films die ze leuk vinden.
+
+6. Terug naar de hoofdpagina: Er is een link om terug te keren naar de hoofdpagina van de website.
+
+7. JavaScript-functionaliteit: De moviePage.js script zorgt voor de interactieve elementen van de pagina, zoals het uitbreiden en samenvouwen van de filmbeschrijving, het verwerken van beoordelingen en het toevoegen van films aan de "Movies You Like"-lijst.
+
+
+Deze pagina is ontworpen om gebruikers gedetailleerde informatie over een bepaalde film te geven en hen in staat te stellen om de film te beoordelen, te bekijken en toe te voegen aan hun favorietenlijst.
+
+
 ## Server-side Javascript [Node.js](https://nodejs.org/en)
 
 ### `thijmenRoutes.js`
