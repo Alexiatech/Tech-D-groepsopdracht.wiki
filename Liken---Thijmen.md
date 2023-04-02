@@ -12,10 +12,16 @@ Deze pagina voegt eigenlijk allerlei functionaliteiten toe aan de rest van het d
 1. ```Javascript
    async function fetchSavedMovies():
    ```
-Deze asynchrone functie haalt de opgeslagen films op via een API-endpoint en converteert het ontvangen antwoord naar JSON-formaat. Vervolgens roept het de displaySavedMovies-functie aan met de opgehaalde gegevens om de films op de pagina weer te geven. Als er een fout optreedt tijdens het ophalen, wordt er een foutmelding in de console weergegeven.
+Deze asynchronische functie haalt de opgeslagen films op via een API en zet het ontvangen antwoord om naar een JSON-formaat. Daardoor roept het de displaySavedMovies-functie aan met de opgehaalde gegevens om de films op de `home.ejs` pagina weer te geven. Als er een fout is wordt deze aangegeven in de console.
 
-2. function displaySavedMovies(savedMovies): Deze functie neemt de opgeslagen films als argument en geeft ze weer op de webpagina. Eerst wordt de opgeslagen films lijst uit de DOM gehaald en wordt de innerHTML leeggemaakt. Vervolgens wordt er voor elke film in de lijst met opgeslagen films een nieuw 'li'-element gemaakt met de bijbehorende HTML-structuur. Tot slot wordt het 'li'-element toegevoegd aan de lijst met opgeslagen films.
+2. ```Javascript
+   function displaySavedMovies(savedMovies):
+   ```
+Deze functie neemt de opgeslagen films als argument en geeft ze weer in de `home.ejs`. Eerst worden de opgeslagen films uit de DOM gehaald en wordt de innerHTML leeggemaakt. Vervolgens wordt er voor elke film in de lijst met opgeslagen films een nieuw 'li'-element gemaakt met de juiste HTML-structuur. Als laatste wordt het 'li'-element toegevoegd aan de lijst met opgeslagen films.
 
-3. fetchSavedMovies();: Deze regel roept de fetchSavedMovies-functie aan wanneer de pagina wordt geladen. Hierdoor wordt de lijst met opgeslagen films gevuld en weergegeven op de webpagina.
+3. ```Javascript
+   fetchSavedMovies();:
+   ```
+Deze regel roept de fetchSavedMovies-functie aan wanneer de pagina wordt geladen. Hij vraagt de opgeslagen lijst met films op en weergeeft ze op de `home.ejs`. 
 
-Samengevat zorgt de savedMovies.js JavaScript-pagina ervoor dat opgeslagen films op de webpagina worden weergegeven door gegevens op te halen via een API-endpoint en de ontvangen gegevens te gebruiken om een lijst met opgeslagen films op de pagina te maken en weer te geven.
+_Samengevat zorgt de savedMovies.js pagina ervoor dat opgeslagen films op de webpagina worden weergegeven door gegevens op te halen via een API. En deze zet eigenlijk de ontvangen gegevens om in en lijst van opgeslagen films en zet deze op de `home.ejs`. 
