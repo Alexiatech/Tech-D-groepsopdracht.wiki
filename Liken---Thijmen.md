@@ -30,16 +30,64 @@ async function getMoviesByGenre(genre) {
 
 3. Route voor het renderen van de homepagina, die films per genre en opgeslagen films ophaalt en weergeeft.
 
+Deze route haalt films op per genre en opgeslagen films uit de database en rendert de homepagina met deze gegevens.
+
+```Javascript
+router.get('/', async (req, res) => {
+  // code om homepagina te renderen met films per genre en opgeslagen films
+});
+```
+
 4. Route voor het renderen van de filmpagina, waarbij een enkele film wordt opgehaald op basis van het film-ID.
+
+Deze route haalt een specifieke film op basis van het film-ID uit de "Movies"-collectie en rendert de filmpagina met de opgehaalde gegevens.
+
+```Javascript
+router.get('/movie/:id', async (req, res) => {
+  // code om filmpagina te renderen met een specifieke film
+});
+```
 
 5. Route om een film op te slaan in de "savedMovies"-collectie.
 
+Deze route slaat een film op in de "savedMovies"-collectie van de database wanneer een POST-verzoek wordt ontvangen met het film-ID in de route-parameter.
+
+```Javascript
+router.post('/save-movie/:id', async (req, res) => {
+  // code om film op te slaan in de 'savedMovies'-collectie
+});
+```
+
 6. Route om opgeslagen films op te halen uit de "savedMovies"-collectie.
+
+Deze route haalt alle opgeslagen films uit de "savedMovies"-collectie en stuurt ze als JSON terug naar de client.
+
+```Javascript
+router.get('/saved-movies', async (req, res) => {
+  // code om opgeslagen films op te halen uit de 'savedMovies'-collectie
+});
+
+```
 
 7. Route om de opgeslagen status van een film te wijzigen (tussen opgeslagen en niet-opgeslagen).
 
-8. Route om de opgeslagen status van een film te controleren en te behouden (bijvoorbeeld voor het markeren van een film als opgeslagen op de gebruikersinterface).
+Deze route controleert of een film al is opgeslagen. Zo ja, dan wordt de film verwijderd uit de "savedMovies"-collectie. Zo nee, dan wordt de film opgeslagen in de "savedMovies"-collectie.
 
+```Javascript
+router.post('/toggle-movie/:movieId', async (req, res) => {
+  // code om de opgeslagen status van een film te wijzigen
+});
+
+```
+
+8. Route om de opgeslagen status van een film te controleren en te behouden.
+
+Deze route controleert of een film is opgeslagen in de "savedMovies"-collectie. Het stuurt 'true' als JSON-antwoord als de film is opgeslagen, en 'false' als de film niet is opgeslagen.
+
+```Javascript
+router.get('/is-movie-saved/:movieId', async (req, res) => {
+// Definieer een route-handler voor GET-verzoeken naar '/is-movie-saved/:movieId'
+```
 
 ## Client-side Javscript [ES6](https://www.w3schools.com/js/js_es6.asp)
 
