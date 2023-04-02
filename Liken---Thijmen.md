@@ -1,9 +1,49 @@
-## Client-side Javscript 
-Leg uit wat en waarom ik dit heb toegepast
+## Server-side Javascript [Node.js](https://nodejs.org/en)
 
-### Javscript pagina's
+### `thijmenRoutes.js`
 
-#### `moviePage.js`
+thijmenroutes.js bevat verschillende routes, middleware en functies voor de MovieMatch applicatie. Het is verantwoordelijk voor de routes van de `home.ejs` en `moviePage.ejs` die communiceren met de "Moviemates" MongoDB-database om films op te halen, op te slaan en te verwijderen. Dit bestand biedt de functionaliteit voor het weergeven van films op basis van hun genre, het opslaan van films, het ophalen van opgeslagen films en het bijwerken van de opgeslagen status van een film.
+
+Hier is een overzicht van de functionaliteiten van het bestand:
+
+1. Middleware om CSS-bestanden te serveren.
+
+Deze middleware zorgt ervoor dat CSS-bestanden correct worden geserveerd met het juiste 'Content-Type' header. Hiermee kan de browser de CSS correct interpreteren en toepassen op de webpagina.
+
+```Javascript
+router.use('/static/styles', express.static(path.join(__dirname, '../static/styles'), {
+  setHeaders: (res) => {
+    res.setHeader('Content-Type', 'text/css');
+  }
+}));
+```
+
+2. Functie getMoviesByGenre om films op te halen op basis van genre uit de "Movies"-collectie.
+
+Deze functie haalt films op basis van het gegeven genre uit de "Movies"-collectie in de MongoDB-database. Het wordt gebruikt om films per genre op de homepagina weer te geven.
+
+```Javascript
+async function getMoviesByGenre(genre) {
+  // code om films op te halen op basis van genre
+}
+```
+
+3. Route voor het renderen van de homepagina, die films per genre en opgeslagen films ophaalt en weergeeft.
+
+4. Route voor het renderen van de filmpagina, waarbij een enkele film wordt opgehaald op basis van het film-ID.
+
+5. Route om een film op te slaan in de "savedMovies"-collectie.
+
+6. Route om opgeslagen films op te halen uit de "savedMovies"-collectie.
+
+7. Route om de opgeslagen status van een film te wijzigen (tussen opgeslagen en niet-opgeslagen).
+
+8. Route om de opgeslagen status van een film te controleren en te behouden (bijvoorbeeld voor het markeren van een film als opgeslagen op de gebruikersinterface).
+
+
+## Client-side Javscript [ES6](https://www.w3schools.com/js/js_es6.asp)
+
+### `moviePage.js`
 
 Deze pagina verbeterd de gebruikers ervaring door interactieve elementen en functionaliteiten toe te voegen.
 
@@ -31,7 +71,7 @@ Deze functie controleert of een film al is opgeslagen in de lijst met favoriete 
 
 Deze functie wijzigt de opgeslagen status van een film door een verzoek naar de server te sturen met het film-ID en de nieuwe opgeslagen status. De server verwerkt dit verzoek en retourneert de bijgewerkte opgeslagen status.
 
-#### `savedMovies.js`
+### `savedMovies.js`
 
 Deze pagina voegt eigenlijk allerlei functionaliteiten toe aan de rest van het document door opgeslagen films op te halen en deze in te laden op de `home.ejs pagina`. 
 
