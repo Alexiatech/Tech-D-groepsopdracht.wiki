@@ -2,7 +2,7 @@
 
 
 * [EJS (HTML) Structuur](#EJS-Structuur)
-1. [Navigatiebalk:](Navigatiebalk)
+1. [Navigatiebalk:](#Navigatiebalk)
 2. [Navigatiebalk:]()
 3. [Navigatiebalk:]()
 4. [Navigatiebalk:]()
