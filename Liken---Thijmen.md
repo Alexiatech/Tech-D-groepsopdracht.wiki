@@ -63,7 +63,7 @@ Deze pagina biedt verschillende functionaliteiten die verband houden met een spe
 Deze pagina is ontworpen om gebruikers gedetailleerde informatie over een bepaalde film te geven en hen in staat te stellen om de film te beoordelen, te bekijken en toe te voegen aan hun favorietenlijst.
 
 
-## Server-side Javascript [Node.js](https://nodejs.org/en)
+## Server-side Javascript
 
 ### `thijmenRoutes.js`
 
