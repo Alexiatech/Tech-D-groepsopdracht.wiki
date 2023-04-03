@@ -2,6 +2,8 @@
 
 
 * ### [EJS (HTML) Structuur](#EJS-Structuur)
+
+* #### [Home.ejs](#Home.ejs)
 1. [Navigatiebalk](#Navigatiebalk)
 2. [Zoekbalk](#Zoekbalk)
 3. [Welkomstbericht](#Welkomstbericht)
@@ -10,9 +12,37 @@
 6. [Filmlijst per genre](#Filmlijst-per-genre)
 7. [Scriptkoppeling](#Scriptkoppeling)
 
+* #### [moviePage.ejs](#moviePage.ejs)
+1. [Navigatie](#Navigatie)
+2. [Filmtitel en poster](#Filmtitel-en-poster)
+3. [Beoordelingssysteem](#Beoordelingssysteem)
+4. [Beschrijving en extra informatie ](#Beschrijving-en-extra-informatie )
+5. ["Play Movie" en "Add to 'Movies You Like'" knoppen](#"Play Movie"-en-"Add-to-'Movies-You-Like'"-knoppen)
+6. [Navigatie](#Navigatie)
+7. [Navigatie](#Navigatie)
 
 * ### [Server-side Javascript](#Serverside-Javascript)
+
+* #### [thijmenroutese.js](#thijmenroutese.js)
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+
 * ### [Client-side Javscript](#Clientside-Javscript)
+
+* #### [moviePage.js](#moviePage.js)
+1.
+2.
+3.
+4.
+5.
+
+* #### [savedMovies.js](#savedMovies.js)
 
 ## Belangrijke onderdelen
 
@@ -52,19 +82,29 @@ De pagina bevat ook een verwijzing naar een JavaScript-bestand (savedMovies.js) 
 
 De pagina is ontworpen om gebruikers te helpen bij het ontdekken en opslaan van films, en om hen te begeleiden bij het vinden van een film om te kijken op basis van hun voorkeuren.
 
-### moviePage.ejs:
+### moviePage.ejs
 
 Deze pagina biedt verschillende functionaliteiten die verband houden met een specifieke film. Hieronder staan de belangrijkste functionaliteiten:
 
-1. Navigatie: Er is een navigatiebalk bovenaan de pagina met links naar de homepagina, zoekfunctie, chatfunctie en het gebruikersprofiel.
+#### Navigatie
 
-2. Filmtitel en poster: De filmtitel wordt prominent weergegeven, samen met een afbeelding van de filmposter.
+Er is een navigatiebalk bovenaan de pagina met links naar de homepagina, zoekfunctie, chatfunctie en het gebruikersprofiel.
 
-3. Beoordelingssysteem: Gebruikers kunnen een film beoordelen met behulp van een sterrensysteem. Ze kunnen kiezen uit 0 tot 5 sterren.
+#### Filmtitel en poster
 
-4. Beschrijving en extra informatie: Er wordt een korte beschrijving van de film weergegeven, met de mogelijkheid om op "Lees meer" te klikken om de volledige beschrijving te lezen. Onder de beschrijving worden ook het genre en de beschikbare talen van de film weergegeven.
+De filmtitel wordt prominent weergegeven, samen met een afbeelding van de filmposter.
 
-5. "Play Movie" en "Add to 'Movies You Like'" knoppen: Gebruikers kunnen op de "Play Movie" knop klikken om de film af te spelen, en op de "Add to 'Movies You Like'" knop om de film toe te voegen aan hun persoonlijke lijst met films die ze leuk vinden.
+#### Beoordelingssysteem
+
+Gebruikers kunnen een film beoordelen met behulp van een sterrensysteem. Ze kunnen kiezen uit 0 tot 5 sterren.
+
+#### Beschrijving en extra informatie 
+
+Er wordt een korte beschrijving van de film weergegeven, met de mogelijkheid om op "Lees meer" te klikken om de volledige beschrijving te lezen. Onder de beschrijving worden ook het genre en de beschikbare talen van de film weergegeven.
+
+#### "Play Movie" en "Add to 'Movies You Like'" knoppen
+
+Gebruikers kunnen op de "Play Movie" knop klikken om de film af te spelen, en op de "Add to 'Movies You Like'" knop om de film toe te voegen aan hun persoonlijke lijst met films die ze leuk vinden.
 
 6. Terug naar de hoofdpagina: Er is een link om terug te keren naar de hoofdpagina van de website.
 
