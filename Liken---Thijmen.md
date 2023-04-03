@@ -1,9 +1,9 @@
 ## Inhoudsopgave
 
 
-1. [EJS (HTML) Structuur](#my-multi-word-header)
-2. [Server-side Javascript](#Server-side Javascript)
-3. [Client-side Javscript](#Client-side Javscript)
+1. [EJS (HTML) Structuur](#EJS-(HTML)-Structuur)
+2. [Server-side Javascript](#Server-side-Javascript)
+3. [Client-side Javscript](#Client-side-Javscript)
 
 ## EJS (HTML) Structuur()
 
