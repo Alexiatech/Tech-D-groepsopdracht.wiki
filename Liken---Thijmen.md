@@ -2,8 +2,8 @@
 
 
 1. [EJS (HTML) Structuur](#my-multi-word-header)
-2. [Server-side Javascript](#Server-side Javascript [Node.js](https://nodejs.org/en))
-3. [Client-side Javscript](#Client-side Javscript [ES6](https://www.w3schools.com/js/js_es6.asp))
+2. [Server-side Javascript](#Server-side Javascript)
+3. [Client-side Javscript](#Client-side Javscript)
 
 ## EJS (HTML) Structuur()
 
