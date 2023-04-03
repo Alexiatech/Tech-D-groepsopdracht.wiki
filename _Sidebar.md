@@ -24,8 +24,9 @@
 * [Opslaan/Verwijderen (liken) - Thijmen](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Liken---Thijmen)
 * [Registreren - Alexia](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Registreren---Alexia)
 * [Profiel aanmaken - Lynn](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Registreren---Alexia)
-* [Filteren - Lars](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Filteren---Lars)
-* [Filteren - Youri](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Filteren-Youri)
+* [Filteren & verwijderen - Lars](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Filteren---Lars)
+* [Filteren | MovieMatcher- Youri](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Filteren-Youri)
+* [Features Integreren](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Features-integreren)
 
 ## Server-side | 
 * [Templating engine](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Templating-engine)
