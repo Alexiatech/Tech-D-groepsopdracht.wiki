@@ -1,11 +1,11 @@
 ## Inhoudsopgave
 
 
-1. [EJS (HTML) Structuur](#EJS-(HTML)-Structuur)
-2. [Server-side Javascript](#Server-side-Javascript)
-3. [Client-side Javscript](#Client-side-Javscript)
+1. [EJS (HTML) Structuur](#EJS-Structuur)
+2. [Server-side Javascript](#Serverside-Javascript)
+3. [Client-side Javscript](#Clientside-Javscript)
 
-## EJS (HTML) Structuur()
+## EJS-Structuur
 
 ### `Home.ejs`
 
@@ -63,7 +63,7 @@ Deze pagina biedt verschillende functionaliteiten die verband houden met een spe
 Deze pagina is ontworpen om gebruikers gedetailleerde informatie over een bepaalde film te geven en hen in staat te stellen om de film te beoordelen, te bekijken en toe te voegen aan hun favorietenlijst.
 
 
-## Server-side Javascript
+## Serverside-Javascript
 
 ### `thijmenRoutes.js`
 
@@ -160,7 +160,7 @@ router.get('/is-movie-saved/:movieId', async (req, res) => {
 // Definieer een route-handler voor GET-verzoeken naar '/is-movie-saved/:movieId'
 ```
 
-## Client-side Javscript [ES6](https://www.w3schools.com/js/js_es6.asp)
+## Clientside-Javscript [ES6](https://www.w3schools.com/js/js_es6.asp)
 
 ### `moviePage.js`
 
