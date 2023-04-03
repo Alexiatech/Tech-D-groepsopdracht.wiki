@@ -2,7 +2,7 @@
 
 
 * [EJS (HTML) Structuur](#EJS-Structuur)
-1. [1. Navigatiebalk:]()(#1.-Navigatiebalk:)
+1. [1. Navigatiebalk:]()(#1.Navigatiebalk )
 2. [1. Navigatiebalk:]()
 3. [1. Navigatiebalk:]()
 4. [1. Navigatiebalk:]()
@@ -22,7 +22,7 @@
 
 Deze pagina is een homepagina voor onze app "MovieMatcher". De belangrijkste functionaliteiten van deze pagina zijn:
 
-#### 1. Navigatiebalk: 
+#### 1.Navigatiebalk 
 
 Bovenaan de pagina is een navigatiebalk met links naar verschillende delen van de website. De links worden weergegeven met iconen voor home, zoeken, chat en profiel.
 
