@@ -1,7 +1,7 @@
 ## Inhoudsopgave
 
 
-* [EJS (HTML) Structuur](#EJS-Structuur)
+* ### [EJS (HTML) Structuur](#EJS-Structuur)
 1. [Navigatiebalk](#Navigatiebalk)
 2. [Zoekbalk](#Zoekbalk)
 3. [Welkomstbericht](#Welkomstbericht)
@@ -11,8 +11,8 @@
 7. [Scriptkoppeling](#Scriptkoppeling)
 
 
-* [Server-side Javascript](#Serverside-Javascript)
-* [Client-side Javscript](#Clientside-Javscript)
+* ### [Server-side Javascript](#Serverside-Javascript)
+* ### [Client-side Javscript](#Clientside-Javscript)
 
 ## Belangrijke onderdelen
 
