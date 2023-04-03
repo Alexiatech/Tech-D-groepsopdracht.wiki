@@ -1,9 +1,9 @@
 ## Inhoudsopgave
 
 
-* ### [EJS (HTML) Structuur](#EJS-Structuur)
+* ## [EJS (HTML) Structuur](#EJS-Structuur)
 
-* #### [Home.ejs](#Home.ejs)
+* ### [Home.ejs](#Home.ejs)
 1. [Navigatiebalk](#Navigatiebalk)
 2. [Zoekbalk](#Zoekbalk)
 3. [Welkomstbericht](#Welkomstbericht)
@@ -12,7 +12,7 @@
 6. [Filmlijst per genre](#Filmlijst-per-genre)
 7. [Scriptkoppeling](#Scriptkoppeling)
 
-* #### [moviePage.ejs](#moviePage.ejs)
+* ### [moviePage.ejs](#moviePage.ejs)
 1. [Navigatie](#Navigatie)
 2. [Filmtitel en poster](#Filmtitel-en-poster)
 3. [Beoordelingssysteem](#Beoordelingssysteem)
@@ -21,9 +21,9 @@
 6. [Terug naar de hoofdpagina](#Terug-naar-de-hoofdpagina)
 7. [JavaScript-functionaliteit](#JavaScript-functionaliteit)
 
-* ### [Server-side Javascript](#Serverside-Javascript)
+* ## [Server-side Javascript](#Serverside-Javascript)
 
-* #### [thijmenroutese.js](#thijmenroutese.js)
+* ### [thijmenroutese.js](#thijmenroutese.js)
 1. [Middleware om CSS-bestanden te serveren](#Middleware-om-CSS-bestanden-te-serveren)
 2. [Lijst op genre](#Lijst-op-genre)
 3. [Route voor het renderen van de homepagina](#Route-voor-het-renderen-van-de-homepagina)
@@ -33,16 +33,16 @@
 7. [Route om de opgeslagen status van een film te wijzigen](#Route-om-de-opgeslagen-status-van-een-film-te-wijzigen)
 8. [Route om de opgeslagen status van een film te controleren en te behouden.](#Route-om-de-opgeslagen-status-van-een-film-te-controleren-en-te-behouden)
 
-* ### [Client-side Javscript](#Clientside-Javscript)
+* ## [Client-side Javscript](#Clientside-Javscript)
 
-* #### [moviePage.js](#moviePage.js)
+* ### [moviePage.js](#moviePage.js)
 1. [Sterrenbeoordeling](#Sterrenbeoordeling)
 2. [Read More/Less functie](#Read-More/Less-functie)
 3. [Add to Movies You Like](#Add-to-Movies-You-Like)
 4. [Functie Controleer of de film is opgeslagen](#Functie-Controleer-of-de-film-is-opgeslagen)
 5. [Functie Wijzig de opgeslagen status van een film](#Functie-Wijzig-de-opgeslagen-status-van-een-film)
 
-* #### [savedMovies.js](#savedMovies.js)
+* ### [savedMovies.js](#savedMovies.js)
 
 1. [Functie om de opgeslagen films op te halen via een API](#Functie-om-de-opgeslagen-films-op-te-halen-via-een-API)
 2. [Functie om de opgeslagen films weer te geven op de home.ejs](#Functie-om-de-opgeslagen-films-weer-te-geven-op-de-home.ejs)
