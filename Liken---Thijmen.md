@@ -2,14 +2,14 @@
 
 
 * [EJS (HTML) Structuur](#EJS-Structuur)
-1. [1. Navigatiebalk:](#1.-Navigatiebalk)
-2. [1. Navigatiebalk:]()
-3. [1. Navigatiebalk:]()
-4. [1. Navigatiebalk:]()
-5. [1. Navigatiebalk:]()
-6. [1. Navigatiebalk:]()
-7. [1. Navigatiebalk:]()
-8. [1. Navigatiebalk:]()
+1. [Navigatiebalk:](Navigatiebalk)
+2. [Navigatiebalk:]()
+3. [Navigatiebalk:]()
+4. [Navigatiebalk:]()
+5. [Navigatiebalk:]()
+6. [Navigatiebalk:]()
+7. [Navigatiebalk:]()
+8. [Navigatiebalk:]()
 
 * [Server-side Javascript](#Serverside-Javascript)
 * [Client-side Javscript](#Clientside-Javscript)
@@ -22,7 +22,7 @@
 
 Deze pagina is een homepagina voor onze app "MovieMatcher". De belangrijkste functionaliteiten van deze pagina zijn:
 
-#### 1. Navigatiebalk 
+#### Navigatiebalk 
 
 Bovenaan de pagina is een navigatiebalk met links naar verschillende delen van de website. De links worden weergegeven met iconen voor home, zoeken, chat en profiel.
 
