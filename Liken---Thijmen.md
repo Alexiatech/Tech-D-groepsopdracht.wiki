@@ -2,14 +2,14 @@
 
 
 * [EJS (HTML) Structuur](#EJS-Structuur)
-1. [Navigatiebalk:](#Navigatiebalk)
-2. [Navigatiebalk:]()
-3. [Navigatiebalk:]()
-4. [Navigatiebalk:]()
-5. [Navigatiebalk:]()
-6. [Navigatiebalk:]()
-7. [Navigatiebalk:]()
-8. [Navigatiebalk:]()
+1. [Navigatiebalk](#Navigatiebalk)
+2. [Zoekbalk](#Zoekbalk)
+3. [Welkomstbericht](#Welkomstbericht)
+4. [MovieMatcher-knop](#MovieMatcher-knop)
+5. [Opgeslagen films](#Opgeslagen-films)
+6. [Filmlijst per genre](#Filmlijst-per-genre)
+7. [Scriptkoppeling](#Scriptkoppeling)
+
 
 * [Server-side Javascript](#Serverside-Javascript)
 * [Client-side Javscript](#Clientside-Javscript)
@@ -26,27 +26,27 @@ Deze pagina is een homepagina voor onze app "MovieMatcher". De belangrijkste fun
 
 Bovenaan de pagina is een navigatiebalk met links naar verschillende delen van de website. De links worden weergegeven met iconen voor home, zoeken, chat en profiel.
 
-`2.` Zoekbalk: 
+#### Zoekbalk 
 
 Er is een zoekbalk waarmee gebruikers naar films kunnen zoeken door een zoekterm in te voeren en op de zoekknop te klikken.
 
-`3.` Welkomstbericht: 
+#### Welkomstbericht 
 
 Er is een welkomstbericht dat de gebruiker (TEC1-D) begroet en hen uitnodigt om een film te kiezen om te bekijken.
 
-`4.` MovieMatcher-knop: 
+#### MovieMatcher-knop 
 
 Er is een knop die de gebruiker doorverwijst naar een pagina waar ze de "MovieMatcher" kunnen proberen, een hulpmiddel dat hen helpt bij het vinden van een film om te kijken.
 
-`5.` Opgeslagen films: 
+#### Opgeslagen films 
 
 Dit gedeelte toont een lijst met films die de gebruiker eerder heeft opgeslagen. Als er geen films zijn opgeslagen, wordt er een afbeelding getoond die de gebruiker uitnodigt om films toe te voegen.
 
-`6.` Filmlijst per genre: 
+#### Filmlijst per genre 
 
 In dit gedeelte worden films per genre weergegeven, zoals Actie, Cartoon, Horror en Sport. Elk genre heeft zijn eigen lijst met filmitems, waarbij elke film wordt weergegeven met een afbeelding, titel en een link naar de filmpagina.
 
-`7.` Scriptkoppeling: 
+#### Scriptkoppeling
 
 De pagina bevat ook een verwijzing naar een JavaScript-bestand (savedMovies.js) dat mogelijk aanvullende functionaliteit biedt die niet direct zichtbaar is in de HTML-code.
 
