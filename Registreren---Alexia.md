@@ -6,3 +6,47 @@ Als je een formulier wilt maken voor een website moet je eerst input type invoer
 
 Om alles data op te slaan hebben we een mongoDB database aangemaakt zodat de gegevens ergens terug te vinden zijn. 
 <img width="400" alt="Screenshot 2023-04-04 at 12 34 49" src="https://user-images.githubusercontent.com/118124953/229766049-238d7575-c09c-4c36-ae80-ff56b047290f.png">
+
+
+De code: 
+router.post('/submit', async (req, res) => {
+  
+      const userName = req.body.Username;
+      const firstName = req.body.Firstname;
+      const lastName = req.body.Lastname;
+      const Phonenumber = req.body.Phonenumber; 
+      const birthday = req.body.birthday;
+      const email = req.body.email;
+      const City = req.body.city;
+      const password = req.body.password;
+
+      // const confirmPassword = req.body.password2;
+      // const error = "Password don't match";
+
+      // console.log(firstName, email, password, birthday);
+      
+      const hashedPassword = await bcrypt.hash(password, 10);
+
+        const userdata = {
+          Username: userName,
+          Firstname: firstName,
+          Lastname: lastName,
+          Phonenumber: Phonenumber,
+          password: hashedPassword,
+          city: City,
+          email: email,
+          dateOfBirth: birthday,
+          Likes: []
+        };
+
+        console.log(userdata);
+        await moviesUser.insertOne(userdata);
+
+         // Maak sessie aan voor de gebruiker bij het registreren
+        req.session.user = userdata;
+
+        // redirect the user to the confirmation page
+        res.redirect('/home/:username');
+
+      
+    });
