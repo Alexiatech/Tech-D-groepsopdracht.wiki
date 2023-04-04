@@ -1,3 +1,5 @@
+# registreren
+
 Ik ben de afgelopen 2 weken bezig geweest met het uitwerken van de feature registeren. Hier ga ik je vertellen wat de code doet en wat ik heb aangesproken. 
 
 Als je een formulier wilt maken voor een website moet je eerst input type invoeren zodat je de gegeven data kan opslaan. 
@@ -53,3 +55,34 @@ router.post('/submit', async (req, res) => {
 
 Wanneer er een POST verzoek binnenkomt op dit eindpunt, dan worden de gegevens uit het verzoek (zoals gebruikersnaam, wachtwoord en email) opgeslagen in een database en wordt de gebruiker doorgestuurd naar de /home/:username pagina. Voordat het wachtwoord in de database wordt opgeslagen, wordt het gehasht met behulp van de bcrypt bibliotheek om de veiligheid te verbeteren. Ook wordt er een sessie gemaakt voor de gebruiker bij het registreren.
 
+# inloggen
+
+<img width="400" alt="Screenshot 2023-04-04 at 12 45 19" src="https://user-images.githubusercontent.com/118124953/229768547-fc849cfc-b6dc-45c2-b0e1-706bf558e31c.png">
+
+wanneer je al een account hebt kan je al via inlog pagina je gegevens schrijven. zodat je op de webapplicatie komt. 
+
+code: 
+    // express session aanmelden 
+    router.post('/login', async (req, res) => {
+      const emailSignin = req.body.emailsign;
+      const passwordSignin = req.body.passwordsign;
+      console.log(moviesUser)
+    
+      const user = await moviesUser.findOne({ email: emailSignin });
+    
+      if (!user) {
+        return res.render('signup', { title: 'sign in', error: 'Invalid email or password' });
+      }
+    
+      const isMatch = await bcrypt.compare(passwordSignin, user.pwd);
+    
+      if (!isMatch) {
+        return res.render('signup', { title: 'sign in', error: 'Invalid email or password' });
+      }
+    
+      req.session.user = user;
+    
+      res.redirect('/home');
+    });
+    
+Wanneer er een POST verzoek binnenkomt op dit eindpunt, dan wordt er gecontroleerd of de gebruikersnaam en het wachtwoord in de database overeenkomen met de ingevoerde waarden. Als dat het geval is, wordt er een sessie gemaakt voor de gebruiker en wordt de gebruiker doorgestuurd naar de /home pagina. Als de gebruikersnaam of het wachtwoord niet overeenkomen, wordt de gebruiker teruggestuurd naar de signup pagina met een foutmelding.
