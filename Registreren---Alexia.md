@@ -50,3 +50,6 @@ router.post('/submit', async (req, res) => {
 
       
     });
+
+Wanneer er een POST verzoek binnenkomt op dit eindpunt, dan worden de gegevens uit het verzoek (zoals gebruikersnaam, wachtwoord en email) opgeslagen in een database en wordt de gebruiker doorgestuurd naar de /home/:username pagina. Voordat het wachtwoord in de database wordt opgeslagen, wordt het gehasht met behulp van de bcrypt bibliotheek om de veiligheid te verbeteren. Ook wordt er een sessie gemaakt voor de gebruiker bij het registreren.
+
