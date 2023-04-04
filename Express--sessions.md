@@ -14,7 +14,7 @@ app.use(session({
     cookie: { secure: true }
 }));
 
-voorbeeld session Facebook : <br>
+## voorbeeld session Facebook : <br>
 Facebook slaat deze informatie op in een server-side database en gebruikt deze om de gebruiker een gepersonaliseerde ervaring te bieden. Bijvoorbeeld, als de gebruiker vrienden heeft die ook Facebook gebruiken, zal de site dit detecteren en suggesties doen voor andere gebruikers die hij kan kennen.
 
 Als de gebruiker zijn sessie beëindigt door uit te loggen of door zijn browser te sluiten, wordt het sessie-ID verwijderd en kan de gebruiker niet langer worden geïdentificeerd.
