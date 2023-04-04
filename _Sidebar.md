@@ -15,6 +15,7 @@
 * [Local Dev Environment](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Local-Dev-Environment)
 * [Planning tools](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/planning-tools)
 * [Linters and Standards](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Linters-and-Standards)
+* [Express-session](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Interface)
 
 ## Progress
 * [Week 1](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Week-1)
