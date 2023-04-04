@@ -8,7 +8,7 @@ Om alles data op te slaan hebben we een mongoDB database aangemaakt zodat de geg
 <img width="400" alt="Screenshot 2023-04-04 at 12 34 49" src="https://user-images.githubusercontent.com/118124953/229766049-238d7575-c09c-4c36-ae80-ff56b047290f.png">
 
 
-De code: 
+De code: <br>
 router.post('/submit', async (req, res) => {
   
       const userName = req.body.Username;
