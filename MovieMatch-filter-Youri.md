@@ -10,6 +10,6 @@ Dit kan uitgebreid worden naar veel meer filters later zodat je nog beter kan fi
 # Express-Session
 Hoe het normaal werkt is dat je een stuk data naar een formulier stuurt en dit kan je dan op de volgende pagina aanspreken om mee te werken. Maar omdat ik meerdere pagina’s heb met meer data heb ik een Express-Session gebruikt waardoor ik dit stuk data langer kan opslaan. Op deze manier kan ik meerdere stukken data sturen naar mijn resultaten pagina en daardoor werkt de filterfunctie.
 
-<img width='500px' src='https://user-images.githubusercontent.com/46448370/229767955-032d621f-f3c4-4fe1-96e2-cb0c4ad40b56.png'>
+<img width='1000px' src='https://user-images.githubusercontent.com/46448370/229767955-032d621f-f3c4-4fe1-96e2-cb0c4ad40b56.png'>
 
 
