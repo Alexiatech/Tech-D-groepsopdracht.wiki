@@ -26,6 +26,8 @@ De server.js haalt een gebruiker op uit een MongoDB database.
 De informatie over de huidige gebruiker wordt opgeslagen in de user-eigenschap van het sessie-object met behulp van de toekenning-operator =. Dit betekent dat de informatie van de gebruiker kan worden opgehaald en gebruikt in andere delen van de applicatie waar de sessie beschikbaar is. <br>
 <img width="249" alt="Screenshot 2023-04-04 at 14 08 50" src="https://user-images.githubusercontent.com/118124953/229787169-c18f09c1-97d2-4d3b-9439-088abe367003.png">
 
+## foutmelding en te weinig tijd
 
+Door foutmeldingen wou hij geen sessions starten. Om uit te zoeken hoe wij dit konden oplossen hebben wij ervoor gekozen om dit te laten en onze webapplicatie op een andere manier dynamisch te maken met de gebruikers gegevens. als wij meer tijd hadden wij zeker sessions toegepast!!
 
 
