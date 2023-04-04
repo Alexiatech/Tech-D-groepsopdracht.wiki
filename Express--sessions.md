@@ -20,7 +20,10 @@ Hier haal de express-session op.
 Dit betekent dat bij elk inkomend verzoek (request) van een gebruiker, de middleware een nieuwe sessie-ID zal genereren, indien deze nog niet bestaat, en deze zal koppelen aan de huidige verzoek (request).
 <img width="720" alt="Screenshot 2023-04-04 at 14 02 23" src="https://user-images.githubusercontent.com/118124953/229785705-c34a67ea-5eca-4c1f-a660-89be1d5a3236.png">
 
+De server.js haalt een gebruiker op uit een MongoDB database. 
+<img width="521" alt="Screenshot 2023-04-04 at 14 08 45" src="https://user-images.githubusercontent.com/118124953/229787257-0b662c4e-d2b9-4512-bf4a-a9bbe3264355.png">
 
+De informatie over de huidige gebruiker wordt opgeslagen in de user-eigenschap van het sessie-object met behulp van de toekenning-operator =. Dit betekent dat de informatie van de gebruiker kan worden opgehaald en gebruikt in andere delen van de applicatie waar de sessie beschikbaar is.
 <img width="249" alt="Screenshot 2023-04-04 at 14 08 50" src="https://user-images.githubusercontent.com/118124953/229787169-c18f09c1-97d2-4d3b-9439-088abe367003.png">
 
 
