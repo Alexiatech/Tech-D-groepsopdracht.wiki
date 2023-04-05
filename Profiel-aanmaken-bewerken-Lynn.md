@@ -27,7 +27,7 @@ In mijn router.js heb ik verschillende routes aangemaakt voor de pagina's met ee
 
 ### EJS
 
-Met EJS heb ik ervoor gezorgd dat de data uit de database op een dynamische manier in wordt geladen en een fallback heeft waardoor er ten aller tijden een resultaat te zien zal zijn. Daarnaast heb ik EJS in de input fields gestopt om ook daar de resultaten te laten zien.
+Met EJS heb ik ervoor gezorgd dat de data uit de database op een dynamische manier in wordt geladen en een fallback heeft waardoor er ten aller tijden een resultaat te zien zal zijn. Daarnaast heb ik EJS in de input fields gestopt om ook daar de resultaten te laten zien: `value="<%= profile.Username %>"`
 
 <img width="332" alt="Scherm­afbeelding 2023-04-05 om 20 15 07" src="https://user-images.githubusercontent.com/47858242/230168469-5ab1f294-cb4f-43b8-8b1d-1902314d9396.png">
 
