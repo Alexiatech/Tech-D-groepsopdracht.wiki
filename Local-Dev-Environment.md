@@ -18,4 +18,5 @@ Voor dit project hebben wij als groep besloten om in visual studio code. Iederee
 
 ## Settings
 
-Dit ligt aan je eigen gebruik van visual studio code. zo lang iedereen aan de [rules] houd van de code zou de settings niet veel uitmaken voor ons project. Ieder mag kiezen welke setting zij gebruiken en/of zij licht of darmmodes gebruiken om mee te werken. 
+Dit ligt aan je eigen gebruik van visual studio code. zo lang iedereen aan de [Rules](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Rules)
+ houd van de code zou de settings niet veel uitmaken voor ons project. Ieder mag kiezen welke setting zij gebruiken en/of zij licht of darmmodes gebruiken om mee te werken. 
