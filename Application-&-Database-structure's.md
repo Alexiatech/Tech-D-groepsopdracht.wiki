@@ -15,7 +15,7 @@ Ons cluster op MongoDB heeft 1 database genaamd MovieMatcher met twee verschille
 2. De tweede collectie heet "Users" hierin worden alle gegevens van de gebruiker bewaard. Maar ook de opgeslagen films van de gebruiker zelf.
 >  Voorbeeld van hoe deze eruit ziet op onze mongodb account
 
-| 'Field' (input)| 'Value' (input)| 
+| 'Field' (input)| 'Value' | 
 | ------------- |:-------------:|
 | _ID (Automatic generated) | Random number made by mongoDB |
 | Username: | (value) | 
