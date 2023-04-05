@@ -13,3 +13,8 @@ Vanuit de homepagina ziet de gebruiker verschillende genres van films waar je ui
 3. Films vinden door de MovieMatch feature(filteren) (door Youri)
 4. Films verwijderen (door Lars)
 5. Account gegevens kunnen aanpassen (door Lynn)
+
+
+https://user-images.githubusercontent.com/118124953/230174970-c6020837-44ef-4724-b6aa-7ad9424c9651.mov
+
+
