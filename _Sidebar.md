@@ -20,6 +20,7 @@
 ## Progress
 * [Week 1](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Week-1)
 * [Week 2](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/week-2)
+* [Week 2,5](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/week-2)
 
 ## Feature's | 
 * [Opslaan/Verwijderen (liken) - Thijmen](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Liken---Thijmen)
