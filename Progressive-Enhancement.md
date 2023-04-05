@@ -12,6 +12,8 @@ Progressive enhancement is belangrijk omdat het een ontwerp- en ontwikkelingsben
 De app blijft werken als de CSS en Javascript wordt uitgeschakeld aan de client-side. Hij wordt wat minder handig in gebruik en daar zullen we in de toekomst nog aan kunnen werken, zodat ook zonder styling de plaatjes niet al te groot worden.
 
 <img width="30%" alt="Scherm­afbeelding 2023-04-05 om 17 53 53" src="https://user-images.githubusercontent.com/112852815/230138107-4cf0d390-6e7b-42cc-9f08-281823273e87.png">
+
 <img width="30%" alt="Scherm­afbeelding 2023-04-05 om 17 55 10" src="https://user-images.githubusercontent.com/112852815/230138159-3d8cb222-1eed-40db-8b9f-4090f5ec6bb8.png">
+
 
 
