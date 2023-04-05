@@ -58,7 +58,8 @@ fout {
 
 Zoveel mogelijk in onze feature [branches](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Branches) commit's maken en een pull request doen naar de main branch. Zodat de wijzigingen klein en overzichtelijk blijven
 
-<img width="100" alt="Screenshot 2023-04-05 at 21 00 28" src="https://user-images.githubusercontent.com/118124953/230179412-ba7f7654-e930-4681-a3b2-026f98d7b47f.png">
+<img width="318" alt="Screenshot 2023-04-05 at 21 03 49" src="https://user-images.githubusercontent.com/118124953/230179716-9e7856b9-1e46-44cf-a175-a039c9a97963.png">
+
 
 
 ### Linters
