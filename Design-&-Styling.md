@@ -2,5 +2,4 @@ Dit is de styleguide voor onze applicatie. Deze styleguide is opgesteld door Lar
 
 ## Styleguide
 
-<img width="685" alt="Screenshot 2023-03-23 at 10 47 00" src="https://user-images.githubusercontent.com/118122875/227165379-b820d43a-480e-487e-a46b-dcc45d96fd70.png">
-
+![Stijlgids](https://user-images.githubusercontent.com/112852815/230093280-d135ed8b-09e8-4486-9992-7c6b0c4401f0.jpg)
