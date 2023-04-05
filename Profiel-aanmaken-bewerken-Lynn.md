@@ -17,7 +17,7 @@ Vervolgens ben ik begonnen met de FORM. Hierin heb ik voor elk object van de use
 
 ### Router
 
-In mijn router.js heb ik verschillende routes aangemaakt voor de pagina's met een POST of GET request a.d.h.v. wat er met de database moet gebeuren (opslaan of eruit halen). Als eerst wordt er een POST request op de profile.ejs gedaan. Alles wat daar binnen komt wordt dan naar de database gestuurd, ofwel als je de input fields invult en vervolgens op de submit button klikt dat redirect je naar de profile.ejs en wordt dus de functie uitgevoerd. Daarna komt de GET functie van profile.ejs, deze zorgt ervoor dat de ingevulde informatie in de input fields op het profile komen te staan. Als laatste heb ik ook een GET functie voor de editProfile.ejs zodat de gebruiker kan zien wat er al in de input fields staat.
+In mijn router.js heb ik verschillende routes aangemaakt voor de pagina's met een POST of GET request a.d.h.v. wat er met de database moet gebeuren (opslaan of eruit halen). Als eerst wordt er een POST request op de profile.ejs gedaan. Alles wat daar binnen komt wordt dan naar de database gestuurd, ofwel als je de input fields invult en vervolgens op de submit button klikt, dan redirect je naar de profile.ejs en wordt dus de functie uitgevoerd. Daarna komt de GET functie van profile.ejs, deze zorgt ervoor dat de ingevulde informatie in de input fields op het profile.ejs komen te staan. Als laatste heb ik ook een GET functie voor de editProfile.ejs zodat de gebruiker kan zien wat er al in de input fields staat.
 
 **( Klein stukje uit mijn router.js)**
 
@@ -25,9 +25,13 @@ In mijn router.js heb ik verschillende routes aangemaakt voor de pagina's met ee
 
 ### EJS
 
+Met EJS heb ik ervoor gezorgd dat de data uit de database op een dynamische manier in wordt geladen en een fallback heeft waardoor er ten aller tijden een resultaat te zien zal zijn. Daarnaast heb ik EJS in de input fields gestopt om ook daar de resultaten te laten zien.
+
 <img width="332" alt="Scherm­afbeelding 2023-04-05 om 20 15 07" src="https://user-images.githubusercontent.com/47858242/230168469-5ab1f294-cb4f-43b8-8b1d-1902314d9396.png">
 
 ### Verhouding
+
+Omdat ik de functie profiel bewerken/aanmaken had, werkte ik nauw samen met de functie van Alexia (registreren/login). Ik heb  ervoor gezorgd dat de gegevens die op Alexia's register pagina worden ingevuld, dat die ook op mijn profile.ejs komen te staan. Vervolgens kun je deze gegevens bewerken in editProfile.ejs en zal het ge-update worden in de database. Dit is simpelweg gedaan door dezelfde variablen te gebruiken voor de gegevens van de user.  
 
 
 
