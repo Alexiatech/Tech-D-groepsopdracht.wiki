@@ -1,4 +1,4 @@
-We wouden onze unieke routes opdelen in een aparte map in de root van de hoofd map, in plaats van alle routes in een grote server.js bestand te schrijven. 
+We hebben onze unieke routes op gedeeld in een aparte map in de root van de hoofd map(main), in plaats van alle routes in een grote server.js bestand te schrijven. 
 
 ## De voordelen
 
@@ -45,12 +45,11 @@ app.use(homeRoutes);
 
 ```
 
-In deze speciale route bestanden gebruiken we router. ipv app.
+In deze speciale route bestanden gebruiken we router. ipv app te gebruiken, omdat deze informatie direct naar de server.js gestuurd wordt zolang we die in de `server.js` definiëeren
+
 
 * router.use       =      app.use
 * router.get       =      app.get
 * router.post      =      app.post
 * router.delete    =      app.delete
 * router.put.use   =      app.use
-
-te gebruiken, omdat deze informatie direct naar de server.js gestuurd wordt zolang we die in de `server.js` definieeren
