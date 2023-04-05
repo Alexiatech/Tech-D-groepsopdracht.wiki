@@ -58,8 +58,9 @@ router.post('/submit', async (req, res) => {
       
     });
 ```
+Eerst heb ik alle input velden aangesproken zodat functie weet over welke objecten ik wil hebben. Voordat het wachtwoord in de database wordt opgeslagen, wordt het gehasht met behulp van de bcrypt bibliotheek om de veiligheid te verbeteren. daarna heb ik een variable gemaakt van alle "userdata" zodat ik gemakelijk kan wat heb ik aangesproken en wat ik in mijn database wil zien qua informatie van de gebruiker. Zodra dit is gebeurt kan de gebruikers verder op de applicatie. vanaf hier kan deze collectie van "gebruikers" gebruiken voor andere functies.
 
-Wanneer er een POST verzoek binnenkomt op dit eindpunt, dan worden de gegevens uit het verzoek (zoals gebruikersnaam, wachtwoord en email) opgeslagen in een database en wordt de gebruiker doorgestuurd naar de /home/:username pagina. Voordat het wachtwoord in de database wordt opgeslagen, wordt het gehasht met behulp van de bcrypt bibliotheek om de veiligheid te verbeteren. Ook wordt er een sessie gemaakt voor de gebruiker bij het registreren.
+
 
 # inloggen
 
@@ -68,6 +69,7 @@ Wanneer er een POST verzoek binnenkomt op dit eindpunt, dan worden de gegevens u
 wanneer je al een account hebt kan je al via inlog pagina je gegevens schrijven. zodat je op de webapplicatie komt. 
 
 code: 
+```Javascript
     // express session aanmelden 
     router.post('/login', async (req, res) => {
       const emailSignin = req.body.emailsign;
@@ -90,5 +92,6 @@ code:
     
       res.redirect('/home');
     });
+```
     
-Wanneer er een POST verzoek binnenkomt op dit eindpunt, dan wordt er gecontroleerd of de gebruikersnaam en het wachtwoord in de database overeenkomen met de ingevoerde waarden. Als dat het geval is, wordt er een sessie gemaakt voor de gebruiker en wordt de gebruiker doorgestuurd naar de /home pagina. Als de gebruikersnaam of het wachtwoord niet overeenkomen, wordt de gebruiker teruggestuurd naar de signup pagina met een foutmelding.
+Wanneer er een POST verzoek binnenkomt op dit eindpunt, dan wordt er gecontroleerd of de gebruikersnaam en het wachtwoord in de database overeenkomen met de ingevoerde waarden. Als dat het geval is, wordt er een sessie gemaakt voor de gebruiker en wordt de gebruiker doorgestuurd naar de home pagina. Als de gebruikersnaam of het wachtwoord niet overeenkomen, wordt de gebruiker teruggestuurd naar de signup pagina met een foutmelding.
