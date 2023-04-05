@@ -1,7 +1,7 @@
 ## Functie
 Ik ben de afgelopen weken bezig geweest met mijn functie profiel bewerken/aanmaken. Het moest ervoor zorgen dat de gegevens die geregistreerd werden op de pagina van Alexia op het profiel kwamen te staan, en dat je deze gegevens vervolgens ook kan bewerken en opslaan. Daarnaast moesten die gegevens ook veranderen in de database als je ze aanpaste op editProfile.ejs.
 
-## Hoe heb ik dit gedaan?
+## Hoe heb ik dit gedaan? (Back-end)
 
 ### Database
 
@@ -34,6 +34,5 @@ Met EJS heb ik ervoor gezorgd dat de data uit de database op een dynamische mani
 ### Verhouding
 
 Omdat ik de functie profiel bewerken/aanmaken had, werkte ik nauw samen met de functie van Alexia (registreren/login). Ik heb  ervoor gezorgd dat de gegevens die op Alexia's register pagina worden ingevuld, dat die ook op mijn profile.ejs komen te staan. Vervolgens kun je deze gegevens bewerken in editProfile.ejs en zal het ge-update worden in de database. Dit is simpelweg gedaan door dezelfde variablen te gebruiken voor de gegevens van de user én om elke keer de laatst aangemaakt user te pakken uit de database met de volgende code waardoor het wordt geupdate als je de gegevens op de register pagina invult: `const profile = await collection.find().sort({ _id: -1 }).limit(1).toArray();`
-
 
 
