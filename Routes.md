@@ -1,4 +1,4 @@
-We hebben onze unieke routes op gedeeld in een aparte map in de root van de hoofd map(main), in plaats van alle routes in een grote server.js bestand te schrijven. 
+Wij hebben onze unieke routes op gedeeld in een aparte map in de root van de hoofd map(main), in plaats van alle routes in een grote server.js bestand te schrijven. 
 
 ## De voordelen
 
@@ -12,9 +12,9 @@ We hebben onze unieke routes op gedeeld in een aparte map in de root van de hoof
 
 ## Hoe passen we dit dan handig toe?
 
-In onze server.js hebben wij al onze basisconfiguratie ingesteld & middlewear toegevoegd. We moeten nu er voor zorgen dan onze unieke routes aan onze server.js, dit doen we als volgd:
+In onze server.js hebben wij al onze basisconfiguratie ingesteld & middlewear toegevoegd. Wij moeten nu er voor zorgen dan onze unieke routes aan onze server.js, dit doen we als volgd:
 
-1. We maken een map in de root aan genaamd: routes
+1. Wij maken een map in de root aan genaamd: routes
 2. In deze map maken we bijvoorbeeld: homeroute.js 
 3. In deze bestanden definiëren we de unieke routes
 
@@ -34,7 +34,7 @@ module.exports = router;
 
 ```
 
-En dit zouden we moeten toevoegen aan onze `server.js`
+En dit zouden wij moeten toevoegen aan onze `server.js`
 
 ```Javascript
 // Importeert de route
@@ -45,8 +45,7 @@ app.use(homeRoutes);
 
 ```
 
-In deze speciale route bestanden gebruiken we router. ipv app te gebruiken, omdat deze informatie direct naar de server.js gestuurd wordt zolang we die in de `server.js` definiëeren
-
+In deze speciale route bestanden gebruiken we router. ipv app te gebruiken, omdat deze informatie direct naar de server.js gestuurd wordt zolang wij die in de `server.js` definiëren.
 
 * router.use       =      app.use
 * router.get       =      app.get
