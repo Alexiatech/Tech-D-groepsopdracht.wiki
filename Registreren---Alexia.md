@@ -1,6 +1,6 @@
-# registreren
+# functie
 
-Ik ben de afgelopen 2 weken bezig geweest met het uitwerken van de feature registeren. Hier ga ik je vertellen wat de code doet en wat ik heb aangesproken. 
+Ik ben de afgelopen 2 weken bezig geweest met het uitwerken van de feature registeren. Hier ga ik je vertellen wat de code doet en wat ik heb aangesproken. ik heb voor mijn vorige opdracht ook een functie gemaakt om te registreren. met dit project ben heb ik deze functie verbonden met het inloggen zodat database collectie voor bij wordt gebruikt en samenwerken. 
 
 Als je een formulier wilt maken voor een website moet je eerst input type invoeren zodat je de gegeven data kan opslaan. 
 <img width="346" alt="Screenshot 2023-04-04 at 11 56 51" src="https://user-images.githubusercontent.com/118124953/229756877-fd6fc84a-3ce5-4419-b557-ad49d7796009.png"><br>
