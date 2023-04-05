@@ -1,0 +1,3 @@
+Deze week(week: 14) zijn wij elke dag gezamenlijk naar school gekomen om aan de onze applicatie te werken. zo konden wij ook gemakkelijk hulp aan elkaar vragen en met elkaar bespreken. iedereen had een taak op zich genomen en daar verder mee gegaan zodat wij als team onze applicatie af is. 
+
+Op de laatste dag zijn er nog een kleine aanpassingen gedaan zodat hij goed werkt loopt. Naast dat wij aan code hebben gezetten, is de laatste informatie nog in de wiki toegevoegd. 
