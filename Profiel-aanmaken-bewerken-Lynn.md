@@ -17,8 +17,9 @@ Vervolgens ben ik begonnen met de FORM. Hierin heb ik voor elk object van de use
 
 ### Router
 
-In mijn router heb ik
+In mijn router.js heb ik verschillende routes aangemaakt voor de pagina's met een POST of GET request a.d.h.v. wat er met de database moet gebeuren (opslaan of eruit halen). Als eerst wordt er een POST request op de profile.ejs gedaan. Alles wat daar binnen komt wordt dan naar de database gestuurd, ofwel als je de input fields invult en vervolgens op de submit button klikt dat redirect je naar de profile.ejs en wordt dus de functie uitgevoerd. Daarna komt de GET functie van profile.ejs, deze zorgt ervoor dat de ingevulde informatie in de input fields op het profile komen te staan. Als laatste heb ik ook een GET functie voor de editProfile.ejs zodat de gebruiker kan zien wat er al in de input fields staat.
 
+( Klein stukje uit mijn router.js)
 <img width="449" alt="Scherm­afbeelding 2023-04-05 om 20 16 08" src="https://user-images.githubusercontent.com/47858242/230168688-87edccaf-a059-4087-916a-392e7f5f9b14.png">
 
 ### EJS
