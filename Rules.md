@@ -73,7 +73,7 @@ Zoveel mogelijk in onze feature [branches](https://github.com/Alexiatech/Tech-D-
 
 ### Git strategie | Commits
 
-We hebben voordat we zijn begonnen met coderen gezorgd dat iedereen de zelfde code setup heeft als de rest. We werken met z'n allen via visual studio code, en beheren de commits hier ook. We hebben hiervoor gekozen omdat je via VSC heel overzichtelijk kan inzien waarin je aan het werken bent en welke wijzigingen er zijn tegen over een CLI interface. We hanteren de volgende regels voor `GIT`
+Wij hebben voordat we zijn begonnen met coderen gezorgd dat iedereen de zelfde code setup heeft als de rest. Wij werken als groep via visual studio code, en ook beheren de commits hier ook. We hebben hiervoor gekozen omdat je via VSC heel overzichtelijk kan inzien waarin je aan het werken bent en welke wijzigingen er zijn tegen over een CLI interface. Wij hanteren de volgende regels voor `GIT`
 
 1. Vermeld altijd een korte beschrijving wat de commit inhoudt
 
@@ -82,4 +82,4 @@ We hebben voordat we zijn begonnen met coderen gezorgd dat iedereen de zelfde co
 
 3. Er voor zorgen dat de code op de main altijd werkend blijft. Mochten er veel aanpassingen zijn geweest dan gaan we per lid pullen en gestructureerd verder. 
 
-4. Als we een mijlpaal hebben bereikt allemaal tegelijk de nieuwe `MAIN` clonen, en vanuit dit punt verder werken aan onze eigen feature in onze persoonlijke [branches](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Branches).
+4. Als wij een mijlpaal hebben bereikt allemaal tegelijk de nieuwe `MAIN` clonen, en vanuit dit punt verder werken aan onze eigen feature in onze persoonlijke [branches](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Branches).
