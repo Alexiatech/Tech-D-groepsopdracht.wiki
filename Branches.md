@@ -22,6 +22,9 @@ Mochten sommige features elkaar nodig hebben dan kunnen we dit via github gemakk
 
 ### Verdeling braches & pagina's
 
+#### Stap 1: 
+Zorgen dat we de front-end werkend krijgen volgens ons figma design. Iedereen heeft zijn eigen pagina's toegewezen gekregen.
+
 Alexia: pagina's 1-2
 * [Branch: Sign-Up---Alexia](https://github.com/Alexiatech/Tech-D-groepsopdracht/tree/Sign-Up---Alexia)
 * [Branch: Register---Alexia](https://github.com/Alexiatech/Tech-D-groepsopdracht/tree/Register---Alexia)
@@ -40,6 +43,46 @@ Youri: pagina's 7-10
 Lynn: pagina's 11-12
 * [Branch: Profiel---Lynn](https://github.com/Alexiatech/Tech-D-groepsopdracht/tree/Profiel---Lynn)
 * [Branch: Profiel-bewerken---Lynn](https://github.com/Alexiatech/Tech-D-groepsopdracht/tree/Profiel-bewerken---Lynn)
+
+#### Stap 2: 
+Persoonlijke featues uitwerken
+
+Alexia:
+* [Alexia-|-feature-signup/registreren](https://github.com/Alexiatech/Tech-D-groepsopdracht/tree/Alexia-%7C-feature-signup/registreren)
+
+Thijmen: 
+* [Thijmen-|-feature-film-opslaan-/-toevoegen](https://github.com/Alexiatech/Tech-D-groepsopdracht/tree/Thijmen-%7C-feature-film-opslaan-/-toevoegen)
+
+Lars: 
+* [Lars-|-feature-zoekfilm-/-delete-movies](https://github.com/Alexiatech/Tech-D-groepsopdracht/tree/Lars-%7C-feature-zoekfilm-/-delete-movies)
+
+Youri: 
+* [Youri-|-feature-moviematch](https://github.com/Alexiatech/Tech-D-groepsopdracht/tree/Youri-%7C-feature-moviematch)
+
+Lynn: * [Lynn-|-feature-account-gegevens-bewerken](https://github.com/Alexiatech/Tech-D-groepsopdracht/tree/Lynn-%7C-feature-account-gegevens-bewerken)
+
+#### Stap 3:
+Laatste puntjes aanpassen
+
+Alexia:
+* [Alexia-|-feature-signup/registreren](https://github.com/Alexiatech/Tech-D-groepsopdracht/tree/Alexia-%7C-feature-signup/registreren)
+
+Thijmen: 
+* [FUNCTIE-liked-movies/inladen-database---THIJMEN/LARS](https://github.com/Alexiatech/Tech-D-groepsopdracht/tree/FUNCTIE-liked-movies/inladen-database---THIJMEN/LARS)
+* [USERNAME-LADE-HOME.EJS---THIJMEN](https://github.com/Alexiatech/Tech-D-groepsopdracht/tree/USERNAME-LADE-HOME.EJS---THIJMEN)
+
+Lars: 
+* [Deleted-pagina-dingen---LARS](https://github.com/Alexiatech/Tech-D-groepsopdracht/tree/Deleted-pagina-dingen---LARS)
+* [FUNCTIE-liked-movies/inladen-database---THIJMEN/LARS](https://github.com/Alexiatech/Tech-D-groepsopdracht/tree/FUNCTIE-liked-movies/inladen-database---THIJMEN/LARS)
+
+Youri: 
+* [HEADER-MOVIEMATCHER---Youri](https://github.com/Alexiatech/Tech-D-groepsopdracht/tree/HEADER-MOVIEMATCHER---Youri)
+* [chaning-moviematcher](https://github.com/Alexiatech/Tech-D-groepsopdracht/tree/chaning-moviematcher)
+
+Lynn: 
+* [laatste-puntjes-op-de-i---LYNN](https://github.com/Alexiatech/Tech-D-groepsopdracht/tree/laatste-puntjes-op-de-i---LYNN)
+* [partials-aanmaken---LYNN](https://github.com/Alexiatech/Tech-D-groepsopdracht/tree/partials-aanmaken---LYNN)
+* [Linkjes-maken---LYNN](https://github.com/Alexiatech/Tech-D-groepsopdracht/tree/Linkjes-maken---LYNN)
 
 `Voorbeeld`
 
