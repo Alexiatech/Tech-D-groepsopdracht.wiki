@@ -1,4 +1,5 @@
 De API die wij gebruikt hebben in de groepsopdracht is een Geolocation API. Deze wordt toegepast wanneer de gebruiker zijn profiel wil veranderen. Je kan op je profiel neerzetten waar je woont en met de Geolocation API pakt het automatisch waar je woont en het laat het ook zien op een kaart waar dat is. 
+
 <img width="358" alt="image" src="https://user-images.githubusercontent.com/46448370/230069013-b88cd924-5fb9-4926-974d-994f88240af5.png">
 
 # Hoe werkt het
