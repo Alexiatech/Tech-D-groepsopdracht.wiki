@@ -1,4 +1,4 @@
-Op deze page kan je de afgesproken regels tussen de teamleden terug vinden.
+Hier hebben wij een documentatie gemaakt over de afspraken die wij gemaakt hebben. Waar wij aanhouden om gemakkelijk te coderen. 
 
 ## De regels
 
