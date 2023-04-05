@@ -6,12 +6,13 @@ Voorbeelden van **HTML-linters** zijn **HTMLHint, Tidy,** en **ESLint** met de h
 ### ESLint
 is in de eerste plaats een linter voor JavaScript-code, maar het kan ook geconfigureerd worden om HTML-code te linten met behulp van de 'html'-plugin. ESLint helpt ontwikkelaars bij het schrijven van consistente en foutvrije code door aanbevelingen en waarschuwingen te bieden. 
 <br>
-![download (1)](https://user-images.githubusercontent.com/118124953/230190526-63f60ae7-a187-4941-9054-5652c6d778ff.png)
+<img width="400" alt="Screenshot 2023-04-05 at 21 52 22" src="https://user-images.githubusercontent.com/118124953/230191884-195a7ab5-d01a-4ad2-927f-992eb99e06b3.png">
 
+<br>
 
 ### indent-rainbow
 
 is een hulpmiddel dat wordt gebruikt om de inspringing van code te controleren en te benadrukken, zodat het gemakkelijker wordt om de structuur van de code te begrijpen.
 <br>
-![indent-rainbow-cover-image](https://user-images.githubusercontent.com/118124953/230190735-05cf3cb2-ed67-43ba-85f2-a6091c54e97e.png)
+<img width="400" alt="Screenshot 2023-04-05 at 21 51 55" src="https://user-images.githubusercontent.com/118124953/230192008-6d35bd43-1b5d-49a0-9fac-6eada73a71d8.png">
 
