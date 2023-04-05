@@ -6,7 +6,7 @@ Een Minimum Viable Product (MVP) is de eerste versie van een product of dienst d
 
 Wij werken met de [Scrum](https://www.scrumcompany.nl/wat-is-scrum/) methode wat inhoudt dat we wekelijkse sprinten maken, deze houden we bij in: [Planning tools](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/planning-tools). Door deze methode te gebruiken krijgen we op korte termijn snel feedback van de [stakeholders](). Wij hebben voornamelijk onderzoek gedaan naar MVP, helaas is het niet reeel voor ons om alles zo snel in deze korte twee weken op de correcte manier uit te voeren. Toch leggen we je graag uit hoe en waarom MVP zo handig kan zijn.
 
-### Hoe hebben werkt het en hoe hebben wij het toegepast
+### Hoe werkt het en hoe hebben wij het toegepast
 
 Na elke sprint hoort er een meeting te zijn waar het product gedemonstreerd wordt. Om snel erachter te komen of we op de goede weg zijn laten we denaast de n gebruikers feedback geven op de eerste versie (MVP). Deze feedback is natuurlijk goed waard omdat we er direct achter komen welke elementen waardevol zijn of geen waarde hebben. Mocht er z'n element gevonden worden vroegtijdig in het design / ontwikkel fase, dan heb je veel tijd en geld bespaart om er zo vroeg achter te komen.
 
