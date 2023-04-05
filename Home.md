@@ -7,7 +7,7 @@ Kom hier meer te weten over onze team opdracht waarin we een applicatie moeten m
 | Thijmen | Liken (opslaan) |
 | Alexia | Registreren & inloggen | 
 | Lynn | Registreren & profiel aanmaken | 
-| Lars | Delete | 
+| Lars | Verwijderen | 
 | Youri | Filteren |
 
 ### Navigeren
