@@ -17,6 +17,8 @@ Vervolgens ben ik begonnen met de FORM. Hierin heb ik voor elk object van de use
 
 ### Router
 
+`router.get('/likes/:username', async (req, res) => {`
+
 In mijn router.js heb ik verschillende routes aangemaakt voor de pagina's met een POST of GET request a.d.h.v. wat er met de database moet gebeuren (opslaan of eruit halen). Als eerst wordt er een POST request op de profile.ejs gedaan. Alles wat daar binnen komt wordt dan naar de database gestuurd, ofwel als je de input fields invult en vervolgens op de submit button klikt, dan redirect je naar de profile.ejs en wordt dus de functie uitgevoerd. Daarna komt de GET functie van profile.ejs, deze zorgt ervoor dat de ingevulde informatie in de input fields op het profile.ejs komen te staan. Als laatste heb ik ook een GET functie voor de editProfile.ejs zodat de gebruiker kan zien wat er al in de input fields staat.
 
 **( Klein stukje uit mijn router.js)**
