@@ -1,6 +1,6 @@
 # Bronvermelding
 
-Hierin vindt je de bronnen die ik heb gebruikt per hoofdstuk.
+Hierin vindt je de bronnen die wij hebben gebruikt per hoofdstuk.
 
 ## Algemeen
 * Docent: Ivo Nijhuis (project-tech)
