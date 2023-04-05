@@ -7,15 +7,15 @@ Voor dit project hebben wij als groep besloten om in visual studio code. Iederee
 
 ## Gebruikte Extensions 
 
-Beautify : zorgt dat de code duidelijk goed staat. (Het lost onze kleine foutjes op).
+**Beautify:** zorgt dat de code duidelijk goed staat. (Het lost onze kleine foutjes op).
 
-ESlint: Controleert je javaScript-code en geeft je feedback wanneer er een bug is de code zit. Het vertelt je precies in welke regel de bug zit in je javaScript-code.
+**ESlint:** Controleert je javaScript-code en geeft je feedback wanneer er een bug is de code zit. Het vertelt je precies in welke regel de bug zit in je javaScript-code.
 
-Live server: zorgt ervoor dat je live je aanpassingen kan kijken op het pagina. Zonder dat je het moet refreshen.
+**Live server:** zorgt ervoor dat je live je aanpassingen kan kijken op het pagina. Zonder dat je het moet refreshen.
 
-W3C Web Validator: controleert je code en geeft je feedback wanneer je bug in de code zit en laat zien waar deze bug zit.
+**W3C Web Validator:** controleert je code en geeft je feedback wanneer je bug in de code zit en laat zien waar deze bug zit.
 
 
 ## Settings
 
-dit ligt aan je eigen gebruik van visual studio code. zo lang iedereen aan de rules houd van de code zou de settings niet veel uitmaken voor ons project. Ieder mag kiezen welke setting zij gebruiken en/of zij licht of darmmodes gebruiken om mee te werken. 
+Dit ligt aan je eigen gebruik van visual studio code. zo lang iedereen aan de [rules] houd van de code zou de settings niet veel uitmaken voor ons project. Ieder mag kiezen welke setting zij gebruiken en/of zij licht of darmmodes gebruiken om mee te werken. 
