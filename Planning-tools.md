@@ -5,12 +5,15 @@
 * [Miro](https://miro.com/welcomeonboard/NnBIRTRJQzZWVDR5RDN5Y0VJRVNORE5QYTM2TTRRbzFoSHE2UVlOME8wMkQxZVdvemNsV05uclFLSE1MQTAzaXwzNDU4NzY0NTMyODUzMjY5MDgxfDI=?share_link_id=942483831893)
 
 * [Trello](https://trello.com/b/WXOMdFW2/tech-d-groepsopdracht)
+
 In Trello hebben we vaak de taken verdeeld en uitgeschreven zodat iedereen wist waar zij of hij aan toe was. Hierdoor kregen wij als groep overzicht van de werkzaamheden die verricht waren of nog verricht moesten worden. Daarbij had elke taak een naam toegedeeld gekregen om gemakkelijk te kunnen zien wie wat moet doen. Daarnaast werden er data aan toegevoegd, zodat we een soort deadline stelden. Deze deadlines waren vaak er kort zodat je nog ruimte had voor eventuele uitloop.
 
 * [Figma](https://www.figma.com/file/N8Iznx3Juxzn3gKqX4mZSh/MovieMates?node-id=0%3A1&t=4onS2xgqgwGcH8FN-1)
+
 In Figma hebben we document gecreëerd waardoor er meerdere mensen tegelijk aan het design (wireframes) konden werken.
 
 ### Algemene communicatie over de lessen en belangrijke nieuwtjes
 
 * Whatsapp
+
 Whatsapp hebben we met name gebruikt om af te stemmen wanneer we met elkaar zijn gaan zitten om van alles te bespreken en elkaar te helpen waar nodig. Ook was Whatsapp de plek om aan te geven wanneer je afwezig was of later was. Hierdoor konden wij elkaar goed op de hoogte houden van meetings of afwezigheden.
