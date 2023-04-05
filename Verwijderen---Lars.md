@@ -52,10 +52,25 @@ Dit render ik naar de pagina aan de hand van een forEach function zodat alle fil
 
 
 ### Verwijderen
-**Route:**
+**Route**
 `router.post('/deleteMovie/:username', async (req, res) => {`
 
-Nu de gelikete films op de pagina worden geladen kunnen we eindelijk films ook gaan verwijderen. 
+Nu alle gelikete films op de pagina worden geladen kunnen we met het verwijderen aan de gang gaan. In plaats van een `router.get` gebruiken we nu `router.post` omdat we gebruik maken van een form die we informatie laten sturen.
+
+Allereerst zorgen we ervoor dat alle waardes worden benoemd en dat we de desbetreffende films filteren. Dit doen we als volgt:
+
+<img width="1279" alt="Scherm­afbeelding 2023-04-05 om 13 54 17" src="https://user-images.githubusercontent.com/112852815/230073113-ff46d343-7b3f-4098-8c62-404e867944aa.png">
+
+De titel/titels die we in de form hebben geselecteerd worden nu meegegeven aan de let `titles`. Vervolgens zoeken we net als bij het laden van de films de gebruiker in de database weer op. Dan worden in `likedMovies` de filmtitels van de ene database met de andere vergeleken. Voor elke die overeen komt stuurt hij de titel door.
+
+Omdat de gebruiker niet alleen 1 film, maar misschien ook meerdere tegelijk wilt verwijderen maak ik gebruik van if else statements waardoor het mogelijk wordt om zowel enkele als meerdere films tegelijk te verwijderen. Dit komt omdat je een bepaalde operator mee moet geven om een array te kunnen lezen in Mongodb. Dat kan dus fouten opleveren als je `$in` niet gebruikt voor meerdere films of als je `$in` wel gebruikt voor een enkele film. Dit heb ik met de volgende code opgelost:
+
+<img width="428" alt="Scherm­afbeelding 2023-04-05 om 13 54 29" src="https://user-images.githubusercontent.com/112852815/230076142-ac9c3586-32b0-443f-b566-9c1faa87f919.png">
+
+Hierdoor wordt er bekeken of de array 'titles' een array is of niet. Is titles een array dan geeft hij de waarde `$in` mee anders niet. Dat wordt geplaatst op de plek waar query staat in de code hieronder.
+
+`await db.collection('Users').updateOne({ Username: user }, query);`
+
 
 
 
