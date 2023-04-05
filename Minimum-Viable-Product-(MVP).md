@@ -8,7 +8,7 @@ Wij werken met de [Scrum](https://www.scrumcompany.nl/wat-is-scrum/) methode wat
 
 ### Hoe werkt het en hoe hebben wij het toegepast
 
-Na elke sprint hoort er een meeting te zijn waar het product gedemonstreerd wordt. Om snel erachter te komen of we op de goede weg zijn laten we denaast de n gebruikers feedback geven op de eerste versie (MVP). Deze feedback is natuurlijk goed waard omdat we er direct achter komen welke elementen waardevol zijn of geen waarde hebben. Mocht er z'n element gevonden worden vroegtijdig in het design / ontwikkel fase, dan heb je veel tijd en geld bespaart om er zo vroeg achter te komen.
+Na elke sprint hoort er een meeting te zijn waar het product gedemonstreerd wordt. Om snel erachter te komen of we op de goede weg zijn laten we de naast de gebruikers feedback geven op de eerste versie (MVP). Deze feedback is natuurlijk goed waard omdat we er direct achter komen welke elementen waardevol zijn en/of geen waarde hebben. Als er vroegtijdig een element gevonden wordt in het design of ontwikkelfase, dan is er veel tijd en geld bespaart om er zo vroeg achter te komen.
 
 Maar stel je voor dat de gebruikers heel tevreden zijn over de MVP, dan kunnen we door middel naar de feedback kijken een goeie inschatting maken welke elementen het meeste waarde toevoegen aan de gebruiker. Hierdoor kunnen we deze elementen als items met een hoge prioriteit zien. En dit zou je zo in elke sprint kunnen doen om op nieuwe en waardevolle inzichten te komen.
 
@@ -32,7 +32,7 @@ Dit zijn factoren die er bij moeten zijn! Als we deze factoren niet zouden toepa
 
 ### Prestatiefactor
 
-Dit zijn factoren die invloed hebben op de tevredenheid van onze gebruikers. Als we deze factoren niet toepassen dan zijn onze gebruikers zeker ontevreden. Maar als we meer van deze factoren zouden toepassen dan leid dat tot een grotere tevredenheid bij onze gebruikers.
+Dit zijn factoren die invloed hebben op de tevredenheid van onze gebruikers. Als we deze factoren niet toepassen dan zijn onze gebruikers ontevreden. Maar als we meer van deze factoren zouden toepassen dan leid dat tot een grotere tevredenheid bij onze gebruikers.
 > Een voorbeeld van een prestatiefactor is de kwaliteit van het voedsel. Hoe beter hoe tevredener de klanten zijn.
 
 ### WOW-factoren
