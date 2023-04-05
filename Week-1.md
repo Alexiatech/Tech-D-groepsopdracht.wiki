@@ -16,7 +16,7 @@ Deze week zijn we begonnen met het uitdenken van het concept en hebben we deze z
 
 ![b988dd59-7ed3-4413-9daf-a011fe6e836e](https://user-images.githubusercontent.com/47858242/227210961-f027c8c3-954c-423a-87ed-9c0e79f30ae2.JPG)
 
-Gelukkig hebben we bovenstaand probleem kunnen oplossen door hulp van de leraren en Quinten Kok uit de TEC1 klas. Elk lid die dit probleem had moest een SSH key aanmaken, eenmaal als we een token hadden dan moest Alexia de github master deze key in de respository verwerken. 
+Gelukkig hebben we het bovenstaande probleem kunnen oplossen door hulp van de leraren en Quinten Kok uit de TEC1 klas. Elk lid die dit probleem had moest een SSH key aanmaken, eenmaal als we een token hadden dan moest Alexia de github master deze key in de respository verwerken. 
 
 <img width="676" alt="Screenshot 2023-03-25 at 09 05 17" src="https://user-images.githubusercontent.com/118122875/227705463-d9d27a1f-395a-4cb0-9b5e-1b6a1f802aea.png">
 
