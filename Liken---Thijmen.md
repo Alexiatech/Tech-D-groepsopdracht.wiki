@@ -56,11 +56,11 @@
 
 Deze pagina is een homepagina voor onze app "MovieMatcher". Vanuit deze pagina kan je navigeren naar elke functionaliteit van de MovieMatcher applicatie. 
 
-#### Navigatiebalk 
+* #### Navigatiebalk 
 
 Onderaan de applicatie is een navigatiebalk met links naar verschillende delen van de website. De links worden weergegeven met iconen voor home, zoeken, (chat werkt niet) en profiel.
 
-#### Opgeslagen films bekijken (STER)
+* #### Opgeslagen films bekijken (STER)
 
 Vanuit de home pagina kan je ook gemakkelijk een overzicht openen van de opgeslagen films door op de ster rechts boven aan de homepagina te klikken. Deze verwijst de gebruiker door naar de feature van Lars waarin je meerdere films kan selecteren en kan verwijderen.
 
