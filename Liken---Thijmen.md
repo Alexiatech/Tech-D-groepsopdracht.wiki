@@ -1,6 +1,6 @@
 ## Mijn aandeel
 
-Ik vindt de samenwerking in onze groep fijn! We hebben goed gewerkt met de [Planning tools](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/planning-tools). Ik heb geprobeerd de wiki up to date te houden met informatie die belangrijk was op het moment. Dit deden ik en alexia zoveel mogelijk samen. We hebben de front end eerst gemaakt en daarna de functionaliteiten uitgewerkt. Maar omdat mijn pagina home.ejs zoveel connectie heeft met de andere pagina's (functionaliteiten) kwamen we weleens in de knel. Toch vonden we samen altijd wel een oplossingen op problemen. Ik heb veel andere mensen kunnen helpen en andere hebben mij weer kunnen helpen, dus dat is fijn. De pagina's die ik heb uitgewerkt zijn vindt je hieronder in de inhoudsopgave.
+Ik vindt de samenwerking in onze groep fijn! We hebben goed gewerkt met de [Planning tools](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/planning-tools). Ik heb geprobeerd de wiki up to date te houden met informatie die belangrijk was op het moment als mede gitmaster. We hebben de front end eerst gemaakt en daarna de functionaliteiten uitgewerkt. Maar omdat mijn pagina home.ejs zoveel connectie heeft met de andere pagina's (functionaliteiten) kwamen we weleens in de knel. Toch vonden we samen altijd wel een oplossingen op problemen. Ik heb veel andere mensen kunnen helpen en andere hebben mij weer kunnen helpen, dus dat is fijn. De pagina's die ik heb uitgewerkt zijn vindt je hieronder in de inhoudsopgave.
 
 ## Inhoudsopgave
 
