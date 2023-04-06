@@ -4,7 +4,7 @@ Kom hier meer te weten over onze team opdracht waarin we een applicatie moeten m
 
 | Naam student| Feature | 
 | ------------- |:-------------:| 
-| Thijmen | Liken (opslaan) |
+| Thijmen | Opslaan/verwijderen |
 | Alexia | Registreren & inloggen | 
 | Lynn | Registreren & profiel aanmaken | 
 | Lars | Verwijderen | 
