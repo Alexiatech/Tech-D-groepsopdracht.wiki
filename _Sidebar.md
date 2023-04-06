@@ -34,6 +34,8 @@
 * [Templating engine](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Templating-engine)
 * [Application & Database structure's](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Application-&-Database-structure's)
 * [Lazy Loading](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Lazy-Loading)
+*[[http compression](https://stackoverflow.com/questions/46391318/enabling-http-compression-with-express)] (https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/http-compression-with-express)
+
 
 ## Client-side | 
 * [Progressive Enhancement](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Progressive-Enhancement)
