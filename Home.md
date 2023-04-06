@@ -4,9 +4,9 @@ Kom hier meer te weten over onze team opdracht waarin we een applicatie moeten m
 
 | Naam student| Feature | 
 | ------------- |:-------------:| 
-| Thijmen | Opslaan/verwijderen |
+| Thijmen | Opslaan/Verwijderen |
 | Alexia | Registreren & inloggen | 
-| Lynn | Registreren & profiel aanmaken | 
+| Lynn | Profiel aanpassen | 
 | Lars | Verwijderen | 
 | Youri | Filteren |
 
