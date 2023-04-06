@@ -5,12 +5,12 @@
 
 * ### [Home.ejs](#Home.ejs)
 1. [Navigatiebalk](#Navigatiebalk)
-2. [Zoekbalk](#Zoekbalk)
-3. [Welkomstbericht](#Welkomstbericht)
-4. [MovieMatcher-knop](#MovieMatcher-knop)
-5. [Opgeslagen films](#Opgeslagen-films)
-6. [Filmlijst per genre](#Filmlijst-per-genre)
-7. [Scriptkoppeling](#Scriptkoppeling)
+2. [Opgeslagen films bekijken (STER)](#Opgeslagen-films-bekijken-(STER))
+3. [Zoekbalk](#Zoekbalk)
+4. [Welkomstbericht](#Welkomstbericht)
+5. [MovieMatcher-knop](#MovieMatcher-knop)
+6. [Opgeslagen films](#Opgeslagen-films)
+7. [Filmlijst per genre](#Filmlijst-per-genre)
 
 * ### [moviePage.ejs](#moviePage.ejs)
 1. [Navigatie](#Navigatie)
@@ -54,11 +54,15 @@
 
 ### `Home.ejs`
 
-Deze pagina is een homepagina voor onze app "MovieMatcher". De belangrijkste functionaliteiten van deze pagina zijn:
+Deze pagina is een homepagina voor onze app "MovieMatcher". Vanuit deze pagina kan je navigeren naar elke functionaliteit van de MovieMatcher applicatie. 
 
 #### Navigatiebalk 
 
-Bovenaan de pagina is een navigatiebalk met links naar verschillende delen van de website. De links worden weergegeven met iconen voor home, zoeken, chat en profiel.
+Onderaan de applicatie is een navigatiebalk met links naar verschillende delen van de website. De links worden weergegeven met iconen voor home, zoeken, (chat werkt niet) en profiel.
+
+#### Opgeslagen films bekijken (STER)
+
+Vanuit de home pagina kan je ook gemakkelijk een overzicht openen van de opgeslagen films door op de ster rechts boven aan de homepagina te klikken. Deze verwijst de gebruiker door naar de feature van Lars waarin je meerdere films kan selecteren en kan verwijderen.
 
 #### Zoekbalk 
 
@@ -66,25 +70,21 @@ Er is een zoekbalk waarmee gebruikers naar films kunnen zoeken door een zoekterm
 
 #### Welkomstbericht 
 
-Er is een welkomstbericht dat de gebruiker (TEC1-D) begroet en hen uitnodigt om een film te kiezen om te bekijken.
+Er is een welkomstbericht dat de gebruiker (Larsvv) begroet en de gebruiker eigenlijk uitnodigt om een film te kiezen om te bekijken.
 
 #### MovieMatcher-knop 
 
-Er is een knop die de gebruiker doorverwijst naar een pagina waar ze de "MovieMatcher" kunnen proberen, een hulpmiddel dat hen helpt bij het vinden van een film om te kijken.
+Er is een knop die de gebruiker doorverwijst naar een pagina waar ze de "MovieMatcher" kunnen proberen, dit is de functionaliteit waarbij er een gebruiker aan een film wordt gematched door een stappenplan te gaan.
 
 #### Opgeslagen films 
 
-Dit gedeelte toont een lijst met films die de gebruiker eerder heeft opgeslagen. Als er geen films zijn opgeslagen, wordt er een afbeelding getoond die de gebruiker uitnodigt om films toe te voegen.
+Er is een verschijnt een opgeslagen lijst zodra een gebruiker een film heeft opgeslagen in de moviePage.ejs. Deze film wordt opgeslagen in de database in de user collectie. Er wordt een array van Likes toegevoegd waarin de opgeslagen films worden opgeslagen. De gegevens in deze array worden ingeladen op de home.ejs. Zolang er nog geen films zijn opgeslagen word er een afbeelding laten zie die de gebruiker uitlegt hoe je een film kan opslaan. 
 
 #### Filmlijst per genre 
 
-In dit gedeelte worden films per genre weergegeven, zoals Actie, Cartoon, Horror en Sport. Elk genre heeft zijn eigen lijst met filmitems, waarbij elke film wordt weergegeven met een afbeelding, titel en een link naar de filmpagina.
+In dit gedeelte worden films per genre weergegeven, zoals Actie, Cartoon, Horror en Sport. Elk genre heeft zijn eigen lijst met filmitems, waarbij elke film wordt weergegeven met een afbeelding, titel en een link naar de filmpagina. Deze gegevens haal ik op in de movie collectie waarin de gegevens van de films staan bewaard. Elke film heeft een bepaald genre en ik heb ervoor gezorgd dat elk genre wordt ingeladen als een unieke lijst met een unieke titel.
 
-#### Scriptkoppeling
-
-De pagina bevat ook een verwijzing naar een JavaScript-bestand (savedMovies.js) dat mogelijk aanvullende functionaliteit biedt die niet direct zichtbaar is in de HTML-code.
-
-De pagina is ontworpen om gebruikers te helpen bij het ontdekken en opslaan van films, en om hen te begeleiden bij het vinden van een film om te kijken op basis van hun voorkeuren.
+De home.ejs pagina is er dus vooral om gebruikers te helpen bij het ontdekken en opslaan van films, en om de gebruiker naar een andere pagina te leiden.
 
 ### moviePage.ejs
 
