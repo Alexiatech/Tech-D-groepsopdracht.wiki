@@ -33,6 +33,7 @@
 ## Server-side | 
 * [Templating engine](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Templating-engine)
 * [Application & Database structure's](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Application-&-Database-structure's)
+* [Lazy Loading](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Lazy-Loading)
 
 ## Client-side | 
 * [Progressive Enhancement](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/Progressive-Enhancement)
