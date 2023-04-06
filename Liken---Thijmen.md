@@ -1,5 +1,10 @@
+## Mijn aandeel
+
+Ik vindt de samenwerking in onze groep fijn! We hebben goed gewerkt met de [Planning tools](https://github.com/Alexiatech/Tech-D-groepsopdracht/wiki/planning-tools). Ik heb geprobeerd de wiki up to date te houden met informatie die belangrijk was op het moment. Dit deden ik en alexia zoveel mogelijk samen. We hebben de front end eerst gemaakt en daarna de functionaliteiten uitgewerkt. Maar omdat mijn pagina home.ejs zoveel connectie heeft met de andere pagina's (functionaliteiten) kwamen we weleens in de knel. Toch vonden we samen altijd wel een oplossingen op problemen. Ik heb veel andere mensen kunnen helpen en andere hebben mij weer kunnen helpen, dus dat is fijn. De pagina's die ik heb uitgewerkt zijn vindt je hieronder in de inhoudsopgave.
+
 ## Inhoudsopgave
 
+Hieronder kan je gemakkelijk navigeren naar het stukje code waarnaar jij benieuwd bent!
 
 * ## [EJS (HTML) Structuur](#EJS-Structuur)
 
@@ -42,13 +47,6 @@
 4. [Functie Controleer of de film is opgeslagen](#Functie-Controleer-of-de-film-is-opgeslagen)
 5. [Functie Wijzig de opgeslagen status van een film](#Functie-Wijzig-de-opgeslagen-status-van-een-film)
 
-* ### [savedMovies.js](#savedMovies.js)
-
-1. [Functie om de opgeslagen films op te halen via een API](#Functie-om-de-opgeslagen-films-op-te-halen-via-een-API)
-2. [Functie om de opgeslagen films weer te geven op de home.ejs](#Functie-om-de-opgeslagen-films-weer-te-geven-op-de-home.ejs)
-3. [Gebruik de opgeslagen films](#Gebruik-de-opgeslagen-films)
-
-## Belangrijke onderdelen
 
 ## EJS-Structuur
 
