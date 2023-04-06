@@ -196,19 +196,19 @@ router.post('/save-movie/:id', async (req, res) => {
 
 Deze pagina verbeterd de gebruikers ervaring door interactieve elementen en functionaliteiten toe te voegen.
 
-#### Sterrenbeoordeling
+* #### Sterrenbeoordeling
 
 Hiermee kunnen gebruikers een beoordeling kiezen, puur voor de visuele look en functionaliteit. Het idee was eigenlijk dat de beoordeling naar de server gestuurd wordt en dat we op deze beoordeling kunnen filteren. Door de stuurBeoordeling-functie te gebruiken, maar dat was een nice-to-have dingetje.
 
-#### Read More/Less functie
+* #### Read More/Less functie
 
 Deze functionaliteit toont of verbergt extra tekst op de detailpagina. Wanneer de "read-more" knop wordt geklikt, wordt de extra tekst getoond en wordt de "read-less" knop zichtbaar. Wanneer de "read-less" knop wordt geklikt, wordt de extra tekst verborgen en wordt de "read-more" knop weer zichtbaar.
 
-#### Add to Movies You Like
+* #### Add to Movies You Like
 
 Hiermee kunnen gebruikers een film toevoegen aan of verwijderen uit hun lijst met favoriete films. De code voegt een eventlistener toe aan de "add-to-movies" knop. Wanneer deze knop wordt geklikt, wordt de opgeslagen status van de film opgehaald en bijgewerkt met behulp van de toggleSavedMovie-functie. De knoptekst, kleur en afbeelding worden ook bijgewerkt op basis van de opgeslagen status.
 
-#### Functie Controleer of de film is opgeslagen
+* #### Functie Controleer of de film is opgeslagen
 
 ```Javascript
 Functie checkIfMovieIsSaved:
@@ -216,7 +216,7 @@ Functie checkIfMovieIsSaved:
 
 Deze functie controleert of een film al is opgeslagen in de lijst met favoriete films van een gebruiker. Dit wordt gedaan door een aanvraag te sturen naar de server met het film-ID. De server retourneert vervolgens de opgeslagen status van de film.
 
-#### Functie Wijzig de opgeslagen status van een film
+* #### Functie Wijzig de opgeslagen status van een film
 
 ```Javascript
 Functie toggleSavedMovie:
